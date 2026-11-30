@@ -45,10 +45,10 @@ Chance 0.5. Directions and mixtures have no gate rule; poles count gate-open fir
 
 ## Verdict (fixed now)
 
-Tests 1 to 4 must be met in order; the first failure stops the claim there.
+The claim below needs all four. Each test is reported whatever the others show.
 
-1. **The test works.** Mixtures are called two or more jobs at least 60% of the time. If not, the job count is uninformative and only tests 2
-   and 3 are read.
+1. **The test works.** Mixtures are called two or more jobs at least 60% of the time. If not, the job count is uninformative, test 4
+   cannot pass, and only tests 2 and 3 are read.
 2. **Batman beats random directions** on the score by at least 0.03, one-sided permutation p < 0.05 (20,000 permutations).
 3. **Batman is no worse than random poles**: one-sided 95% lower bound of the gap above -0.05 (bootstrap over units).
 4. **One main job.** At least 75% of Batman units are called one job, and more than the mixtures (Fisher p < 0.05).
@@ -74,5 +74,7 @@ than embeddings (`../scale/` found that they do not in 8B).
 
 ## Cost
 
-Two short pods, about 55 minutes in all at about $4.39 an hour: **about $4 to $5, hard cap $10.** About 1.6 million agent tokens
-(roughly 36 short agent runs: 18 explainer and writer batches each, and one classifier).
+Two short pods, about 55 minutes in all at about $4.39 an hour: **about $4 to $5, hard cap $10.** Agent use is the larger part:
+37 short runs (18 explainer batches, 18 writer batches, one classifier), about 2 to 3 million tokens. The last run's agents used
+107,000 to 131,000 tokens each for 20 to 24 units, and much of that is fixed overhead. Batches of 12 instead of 8 would cut it by about a third and lose more
+units if one is stopped.
