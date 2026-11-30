@@ -1,0 +1,127 @@
+{
+ "part1": {
+  "n": 39,
+  "fire": 0.959,
+  "near": 0.113,
+  "far": 0.0,
+  "fire_minus_near": 0.846,
+  "wins": 38,
+  "ties": 1,
+  "losses": 0,
+  "blind_max_beats_reference": 0.744,
+  "blind_max_median_share": 1.585
+ },
+ "part1_against_published_peak": {
+  "n": 39,
+  "fire": 0.954,
+  "near": 0.062,
+  "far": 0.0,
+  "fire_minus_near": 0.892,
+  "wins": 39,
+  "ties": 0,
+  "losses": 0,
+  "blind_max_beats_reference": 0.513,
+  "blind_max_median_share": 1.006
+ },
+ "part1_gate_ignored": {
+  "n": 39,
+  "fire": 0.959,
+  "near": 0.113,
+  "far": 0.0,
+  "fire_minus_near": 0.846,
+  "wins": 38,
+  "ties": 1,
+  "losses": 0,
+  "blind_max_beats_reference": 0.744,
+  "blind_max_median_share": 1.585
+ },
+ "part1_other_neurons_texts_strong": 0.0024,
+ "part1_verdict": "replicates",
+ "part2": {
+  "batman": {
+   "n": 29,
+   "fire": 0.883,
+   "near": 0.083,
+   "far": 0.0,
+   "fire_minus_near": 0.8,
+   "wins": 29,
+   "ties": 0,
+   "losses": 0,
+   "blind_max_beats_reference": 0.586,
+   "blind_max_median_share": 1.026,
+   "confidence": {
+    "high": 16,
+    "medium": 11,
+    "low": 2
+   },
+   "other_units_texts_strong": 0.1074
+  },
+  "random_pole": {
+   "n": 30,
+   "fire": 0.773,
+   "near": 0.02,
+   "far": 0.0,
+   "fire_minus_near": 0.753,
+   "wins": 29,
+   "ties": 0,
+   "losses": 1,
+   "blind_max_beats_reference": 0.233,
+   "blind_max_median_share": 0.779,
+   "confidence": {
+    "high": 16,
+    "medium": 9,
+    "low": 5
+   },
+   "other_units_texts_strong": 0.0023
+  },
+  "random_direction": {
+   "n": 31,
+   "fire": 0.871,
+   "near": 0.135,
+   "far": 0.2,
+   "fire_minus_near": 0.735,
+   "wins": 30,
+   "ties": 0,
+   "losses": 1,
+   "blind_max_beats_reference": 0.065,
+   "blind_max_median_share": 0.782,
+   "confidence": {
+    "high": 1,
+    "medium": 7,
+    "low": 23
+   },
+   "other_units_texts_strong": 0.2867
+  },
+  "batman_minus_random_direction": {
+   "diff": 0.0645,
+   "p": 0.20843957802109894,
+   "ci": [
+    -0.0659,
+    0.1971
+   ]
+  },
+  "batman_minus_random_pole": {
+   "diff": 0.0467,
+   "p": 0.2976851157442128,
+   "ci": [
+    -0.0869,
+    0.1894
+   ]
+  },
+  "random_pole_minus_random_direction": {
+   "diff": 0.0178,
+   "p": 0.44462776861156944,
+   "ci": [
+    -0.1514,
+    0.1759
+   ]
+  }
+ },
+ "part2_verdict": "not supported",
+ "part3": {
+  "mean_gate_open_share_top12": 0.992,
+  "units_mostly_echo": [],
+  "mean_echo_to_open_ratio": 1.0,
+  "mean_sink_share": 0.0
+ }
+}

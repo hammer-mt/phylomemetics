@@ -1,0 +1,76 @@
+{
+ "batman": {
+  "fire_mean": 0.669,
+  "near_mean": 0.072,
+  "far_mean": 0.005,
+  "other_mean": 0.095,
+  "other_rate": 0.107,
+  "fire_rate_30": 0.883,
+  "fire_rate_50": 0.71,
+  "fire_rate_70": 0.455,
+  "auc_own_vs_other": 0.963,
+  "n": 29
+ },
+ "random_pole": {
+  "fire_mean": 0.559,
+  "near_mean": 0.031,
+  "far_mean": 0.006,
+  "other_mean": 0.013,
+  "other_rate": 0.002,
+  "fire_rate_30": 0.773,
+  "fire_rate_50": 0.54,
+  "fire_rate_70": 0.327,
+  "auc_own_vs_other": 0.974,
+  "n": 30
+ },
+ "random_direction": {
+  "fire_mean": 0.649,
+  "near_mean": 0.18,
+  "far_mean": 0.188,
+  "other_mean": 0.243,
+  "other_rate": 0.287,
+  "fire_rate_30": 0.871,
+  "fire_rate_50": 0.677,
+  "fire_rate_70": 0.477,
+  "auc_own_vs_other": 0.899,
+  "n": 31
+ },
+ "gallery": {
+  "fire_mean": 1.481,
+  "near_mean": 0.137,
+  "far_mean": 0.006,
+  "other_mean": 0.013,
+  "other_rate": 0.002,
+  "fire_rate_30": 0.959,
+  "fire_rate_50": 0.933,
+  "fire_rate_70": 0.841,
+  "auc_own_vs_other": 0.995,
+  "n": 39
+ },
+ "auc_own_vs_other_tests": {
+  "batman_minus_direction": {
+   "diff": 0.0641,
+   "p": 0.0035498225088745564,
+   "ci": [
+    0.0199,
+    0.113
+   ]
+  },
+  "random_pole_minus_direction": {
+   "diff": 0.0743,
+   "p": 0.0018499075046247689,
+   "ci": [
+    0.0269,
+    0.1281
+   ]
+  },
+  "batman_minus_random_pole": {
+   "diff": -0.0102,
+   "p": 0.7620118994050298,
+   "ci": [
+    -0.0362,
+    0.0166
+   ]
+  }
+ }
+}
