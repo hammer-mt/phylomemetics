@@ -52,7 +52,7 @@ p = out["part1"]
 d = p["fire"] - p["near"]
 out["part1_verdict"] = ("replicates" if p["fire"] >= .60 and d >= .40 and p["far"] <= .05 else "fails" if d < .20 else "partial")
 # ---------------------------------------------------------------- Part 2
-grp = {g: [u for u in units if u["group"] == g] for g in ("batman", "random_pole", "random_direction")}
+grp = {g: [u for u in units if u["group"] == g and u["blind"] in P2] for g in ("batman", "random_pole", "random_direction")}
 rows = {}
 out["part2"] = {}
 for g, us in grp.items():

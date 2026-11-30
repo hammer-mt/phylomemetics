@@ -1,0 +1,250 @@
+{
+ "131948": {
+  "label": "The origin wound",
+  "gate_open_share_top12": 1.0,
+  "max_any": 20.75,
+  "max_gate_open": 20.75,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "168352": {
+  "label": "The secret identity",
+  "gate_open_share_top12": 1.0,
+  "max_any": 4.125,
+  "max_gate_open": 4.125,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "128514": {
+  "label": "Heir to a dead father's fortune",
+  "gate_open_share_top12": 1.0,
+  "max_any": 1.265625,
+  "max_gate_open": 1.265625,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "50224": {
+  "label": "The billionaire vigilante",
+  "gate_open_share_top12": 1.0,
+  "max_any": 17.375,
+  "max_gate_open": 17.375,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "145011": {
+  "label": "The Batcave and bat gear",
+  "gate_open_share_top12": 1.0,
+  "max_any": 6.53125,
+  "max_gate_open": 6.53125,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "105434": {
+  "label": "Bats",
+  "gate_open_share_top12": 1.0,
+  "max_any": 15.1875,
+  "max_gate_open": 15.1875,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "84130": {
+  "label": "Gotham City",
+  "gate_open_share_top12": 1.0,
+  "max_any": 3.015625,
+  "max_gate_open": 3.015625,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "589605": {
+  "label": "Commissioner Gordon",
+  "gate_open_share_top12": 1.0,
+  "max_any": 1.0859375,
+  "max_gate_open": 1.0859375,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "584876": {
+  "label": "Losing the prot\u00e9g\u00e9",
+  "gate_open_share_top12": 1.0,
+  "max_any": 2.9375,
+  "max_gate_open": 2.9375,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "31044": {
+  "label": "The joke",
+  "gate_open_share_top12": 1.0,
+  "max_any": 11.375,
+  "max_gate_open": 11.375,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "128822": {
+  "label": "The rogues' gallery",
+  "gate_open_share_top12": 1.0,
+  "max_any": 7.875,
+  "max_gate_open": 7.875,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "130069": {
+  "label": "Superhero powers (peaks on Superman)",
+  "gate_open_share_top12": 1.0,
+  "max_any": 7.6875,
+  "max_gate_open": 7.6875,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "65066": {
+  "label": "Franchise roll-call (Wikipedia style)",
+  "gate_open_share_top12": 1.0,
+  "max_any": 12.625,
+  "max_gate_open": 12.625,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "520801": {
+  "label": "The butler who raised him",
+  "gate_open_share_top12": 1.0,
+  "max_any": 6.28125,
+  "max_gate_open": 6.28125,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "878889": {
+  "label": "Taking in an orphan as a ward",
+  "gate_open_share_top12": 1.0,
+  "max_any": 66.0,
+  "max_gate_open": 66.0,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "498697": {
+  "label": "The villain's lair",
+  "gate_open_share_top12": 0.8333333333333334,
+  "max_any": 8.8125,
+  "max_gate_open": 8.8125,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "481199": {
+  "label": "A bomb",
+  "gate_open_share_top12": 1.0,
+  "max_any": 14.125,
+  "max_gate_open": 14.125,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "17909": {
+  "label": "A funeral",
+  "gate_open_share_top12": 1.0,
+  "max_any": 12.3125,
+  "max_gate_open": 12.3125,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "448712": {
+  "label": "Fell into a vat of chemicals",
+  "gate_open_share_top12": 1.0,
+  "max_any": 5.1875,
+  "max_gate_open": 5.1875,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "765185": {
+  "label": "Two-Face's coin",
+  "gate_open_share_top12": 1.0,
+  "max_any": 30.125,
+  "max_gate_open": 30.125,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "68088": {
+  "label": "Harvey Dent",
+  "gate_open_share_top12": 1.0,
+  "max_any": 9.4375,
+  "max_gate_open": 9.4375,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "13339": {
+  "label": "Selina Kyle",
+  "gate_open_share_top12": 1.0,
+  "max_any": 2.984375,
+  "max_gate_open": 2.984375,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "465474": {
+  "label": "The Riddler",
+  "gate_open_share_top12": 1.0,
+  "max_any": 11.375,
+  "max_gate_open": 11.375,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "496024": {
+  "label": "Jason Todd",
+  "gate_open_share_top12": 1.0,
+  "max_any": 20.25,
+  "max_gate_open": 20.25,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "501280": {
+  "label": "Ra's al Ghul",
+  "gate_open_share_top12": 1.0,
+  "max_any": 8.25,
+  "max_gate_open": 8.25,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "513921": {
+  "label": "Lucius Fox",
+  "gate_open_share_top12": 1.0,
+  "max_any": 13.625,
+  "max_gate_open": 13.625,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "876522": {
+  "label": "A corrupt police force",
+  "gate_open_share_top12": 1.0,
+  "max_any": 33.0,
+  "max_gate_open": 33.0,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "57687": {
+  "label": "Prison and the inmates released",
+  "gate_open_share_top12": 1.0,
+  "max_any": 8.125,
+  "max_gate_open": 8.125,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "465435": {
+  "label": "The antidote",
+  "gate_open_share_top12": 1.0,
+  "max_any": 7.03125,
+  "max_gate_open": 7.03125,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "47532": {
+  "label": "A mutating super-formula",
+  "gate_open_share_top12": 1.0,
+  "max_any": 12.375,
+  "max_gate_open": 12.375,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ },
+ "66576": {
+  "label": "Fear toxin",
+  "gate_open_share_top12": 0.9166666666666666,
+  "max_any": 3.90625,
+  "max_gate_open": 3.90625,
+  "echo_to_open_ratio": 1.0,
+  "sink_share": 0.0
+ }
+}

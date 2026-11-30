@@ -65,3 +65,7 @@ Two short sessions on one rented GPU: about 1 hour to collect top passages and a
   a few loud channels do not decide. No gate rule applies to them.
 - **Part 2 units.** Top families of `discover.py`'s rule on gate-open 32B activations, strongest first, up to 32 families (fewer if
   fewer exist). They are not filtered for names. Passages for explanations come from the same pool for every group.
+- **Part 2: 90 of 96 units.** One writer was stopped by a safety classifier while on six units and did not produce them; they were not retried.
+  Their groups are in `results/cammarata/units.json` (the `blind` ids absent from `part2_texts.json`), logged before scoring. Every other unit
+  has 5, 5, 5 and 1 texts. Random directions are scored without the gate rule, as planned.
+- The hold-out check on word overlap is the same as for the 8B items: none was used to choose texts.

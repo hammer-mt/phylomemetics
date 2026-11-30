@@ -1,0 +1,386 @@
+{
+"U000": {
+"explanation": "No coherent pattern. The marked tokens are mostly function words, identifiers or whitespace (the, une, percent, r, zip(*, missing) in mixed code, web boilerplate, French and plot summary. Best guess: a weak response to a token that introduces a noun or identifier just after a lead-in, in code or page-header text (dictionary field names ending in _join_field, 'welcome to the website of', 'translation missing'). Topic does not seem to matter.",
+"confidence": "low"
+},
+"U001": {
+"explanation": "Responds to the idea of keeping, saving, recording or collecting something so that it is retained for later: keeping received values, recording audio or keystrokes, keeping a log of activities, tracking mileage, reserving strained liquid, saving seeds or bath water, appending items to a list, accumulating parsed data. It fires on or just after the keep/record/store verb or its object, and works in English, French, German and code. It needs the notion of capture-and-retain; merely using, reading, removing or mentioning an item should not fire it, and no particular word is required.",
+"confidence": "high"
+},
+"U002": {
+"explanation": "Responds to the name 'Bruce' and, more broadly, to an initial letter B. It fires on a short word or punctuation immediately before 'Bruce' ('of Bruce McLaren', 'Heidi and Bruce', 'to Bruce', 'www.b|ruceingram') and on bare b/B/Cyrillic Б/ß tokens that start or stand in for a b-word (',b|eta_h', '(B|ild', 'B|OMBORA', 'Б|рюсу', 'ma|ß|e'); once it fires later in a passage whose running character is Bruce. The language and topic (film plots, code, German, Russian) do not matter; any Bruce works, not just one person. Near misses: other male first names, or text whose surrounding tokens neither lead into 'Bruce' nor split off a lone B.",
+"confidence": "medium"
+},
+"U003": {
+"explanation": "Fires on the French discourse adverb \"d'ailleurs\" (besides, incidentally, by the way), on its final piece \"urs\", and once on its near synonym \"du reste\". It works in any register or topic and wherever the adverb sits: opening a sentence, after an auxiliary verb, or as a parenthetical. It should not need the topic, and other French connectives (donc, cependant, toutefois) should not do it. A minority use, apparently unrelated, is the letter \"j\" as the imaginary unit (E + jXI, or 50j in numpy code).",
+"confidence": "high"
+},
+"U004": {
+"explanation": "Responds to a predictable token inside fixed, recycled boilerplate phrases, above all marketplace listing text: 'This item is in the category \"eBay Motors\\Parts & Accessories...\"', 'The item ... is in sale since', where it fires on 'in'. It also fires in datasheet or PDF page boilerplate 'Published (Last):' at the bracket and colon, and on 'Hall' in 'Rock and Roll Hall of Fame induction'. Needs the stock templated phrase; ordinary 'in' or ordinary product prose should not fire. The remaining cases (log timestamps, setWindowModality, spun or garbled text) suggest a general formulaic or auto-generated text response.",
+"confidence": "medium"
+},
+"U005": {
+"explanation": "No coherent pattern: the passages mix Python code, licence headers, a news item, blogging-award rules and code comments. Best guess: mid-statement tokens in formulaic, boilerplate or initialisation text (pygame.init, itertools.count(1,1), PY3 import, standard licence sentence, 'Steward and Bailiff of', dynamic-programming snippets), i.e. stock Python setup code and rote wording, often at a highly predictable continuation or repeat of something just seen. Ordinary non-formulaic narrative prose would probably not fire it.",
+"confidence": "low"
+},
+"U006": {
+"explanation": "Responds to Chinese official/bureaucratic policy prose: government notices, laws, Party-state organs and development policy, marked on abstract administrative nouns such as 机制 (mechanism), 要素 (factors), 资金 (funds), 任务 (task), 省级/各级 (provincial/all levels), 中央, 明确, 过渡期. It also fires, more weakly, on similar government investment/development-framework jargon in other languages ('Regional Investment Framework', Spanish 'preinversión' public funding). It needs the formal institutional register; casual, commercial or technical Chinese, or plain news without administrative vocabulary, should not fire.",
+"confidence": "high"
+},
+"U007": {
+"explanation": "Mixed, but leans to fantasy and superhero or game text about special powers, coloured energy and magical objects: a kryptonite ring, a glowing green crystal, an enchanted lasso and tiara, a symbiote, cosmic power, the Green Goblin, the element 'light' in a list with 'wind', a girl with white skin and blue eyes. The marked token is often the colour, element or object word, or a word just before it. Ordinary crime or fight narration without a special item, power or otherworldly realm would probably not fire it. A few hits (a colour tuple in card-game code, \"the\" before a noun) are loose, so the pattern is a guess: coloured or cosmic powers and power objects, in the manner of Green Lantern.",
+"confidence": "low"
+},
+"U008": {
+"explanation": "No clear pattern. Tokens are scattered word pieces or words in code and in several languages (Permission, timedelta, discovery, startag, Cyrillic, Chinese and German fragments, 'Blue' moon). Best guess: a weak response to a token that continues or completes a technical term or an item in a list (second of a series of moon names, import names such as 'import Permission', 'datetime, timedelta, Timedelta', components such as detector). No topic or emotion needed.",
+"confidence": "low"
+},
+"U009": {
+"explanation": "No coherent pattern. Marked tokens are mostly strongly predictable completions inside fixed or repetitive material: __init__ definitions, repeated static JS file lists, start_new_thread, 'evil for evil', tele-path-y, 'admitted to practice'. Best guess: code dealing with Python classes plus threads, queues, sockets and connections (def __init__, reactor.addReader, queue.get(True, 1.0), thread.start_new_thread), with weak unrelated firing on predictable word-pieces in other languages.",
+"confidence": "low"
+},
+"U010": {
+"explanation": "Mostly fires on single Chinese/Japanese characters that form part of a technical or infrastructure compound: 牵引 (traction), 引出 (leads out from the station), 主机 (host machine), 备降/备表 (alternate/backup), 尾气 (tailpipe exhaust), 大廳 (station hall), 首期工程 (first phase), and also English 'head' (spindle head) and 'Host' in code. Contexts lean to railways, airports, machinery, storage servers and engineering descriptions, often with specifications. The shared idea may be a head/main/host/backup unit or a facility part in a transport or equipment description. Pattern is loose; a couple of cases (product name 品名, 浮世絵) do not fit. Literary or everyday Chinese should not fire.",
+"confidence": "low"
+},
+"U011": {
+"explanation": "Responds to claims that a treatment, product, drug, diet or supplement works: preventing migraines, regrowing hair, losing weight, weight management, reducing freckles. The marked token is usually the outcome word (\"prevention\", \"reduce\", \"lose\", \"loss\", \"lost\", or \"to\" in \"was shown to regrow\"). It wants health, weight loss or remedy text naming the benefit or the dosage; neutral disease descriptions without a remedy or benefit are near misses. A few unrelated code and printing hits (\"file_to\", \"mongo-config\") look like noise.",
+"confidence": "high"
+},
+"U012": {
+"explanation": "Responds to deterrence: punishment, sentencing or threat of penalty used to discourage others from bad behaviour. Fires on 'deter/deterrent/disincentive/abschreckend', and also without the word on 'sends a (powerful) message', 'make an example of her to warn', 'slaps on the wrist', sentence reform, the death penalty, or cameras that ward off intruders with the danger of being caught. Needs the idea of incentives or consequences shaping would-be offenders' future conduct; plain reports of a crime, arrest or trial without that idea should not fire. Works in other languages.",
+"confidence": "high"
+},
+"U013": {
+"explanation": "Responds to hedged possibility: a modal such as may, might, could or would (or the subject slot 'it' just before such a hedge) in advisory or cautionary prose, typically after a condition or concession ('if your decision is based on this, you may...', 'lightly stained surfaces may require additional coats', 'researchers might want to check', 'it can start to show signs of instability'). It needs a qualified general statement about a potential problem, need or recommendation, often instructional or product text; Russian equivalents ('it is advisable', 'in unclear cases') also fire. Flat statements of fact, commands, and narrative past events should not fire.",
+"confidence": "high"
+},
+"U014": {
+"explanation": "Responds to public-sector or institutional service terminology, especially the closing word of a fixed name for a government, civil or local-authority function: 'Civil Protection Agency', 'civil support', 'gestion municipale', 'National Disability Insurance Scheme', 'additional needs' education, local self-government (自治体, самоуправления), DDA accessibility compliance, 'IT Service Management', childcare (子育て). The cue is multiword administrative names for protecting, supporting or managing citizens and services, in any language. It does not need a particular topic, as disasters, disability, schools and councils all work. Private individuals' activities or purely commercial text without such institutional phrases should not fire; a couple of passages (software identifiers) are noise.",
+"confidence": "low"
+},
+"U015": {
+"explanation": "Fires on a generic or title noun that has just been used, or is strongly expected, in the same passage and is now modified by a new qualifier: \"playoff games\" after \"regular-season games\", \"NHL game\" after earlier games, \"dubbed anime\", \"Batman in Batman Returns\", \"Hollywood Studios\" in a repeating list, \"Rangers\". Most cases are sports reporting about games and teams (hockey, football, baseball), plus entertainment franchise and film-review text. The token is a whole word, commonly game/games, a team name, or the name of the work or its character. Sports or film text at a fresh, first-mention verb or number would not fire it.",
+"confidence": "medium"
+},
+"U016": {
+"explanation": "Responds to the names of DC Comics characters and properties, especially the second token of a two-part name: 'Red Hood' at 'Hood' (strongest), 'Justice League' at 'League', 'Arkham', 'Loeb', and 'Harley' (Quinn). Needs a Batman or DC superhero context, usually plot summary but also comics news. It favours supporting characters and groups such as Red Hood / Jason Todd, Harley Quinn and the Justice League over Batman himself; a red hood as clothing or a sports league would not fire.",
+"confidence": "high"
+},
+"U017": {
+"explanation": "Responds to the last piece of an unusual proper name or coined identifier that is split into sub-word tokens, usually very near the start of a document: webo|ob, Cog|ent, d|dt, Brod|beck, Gallego|o, gman|e, SH|APES, Ko|alition. The typical setting is a Python file header with copyright, author or licence lines or a first import, where a project, package or surname appears. It needs a rare name completed by its final fragment; ordinary dictionary words and names later in running prose are less likely to fire.",
+"confidence": "medium"
+},
+"U018": {
+"explanation": "Responds to the word 'gameplay' in video game text: fires on 'gameplay' or on the 'play' piece of 'Game|play'/'GAME|PLAY', in reviews, trailers, feature lists, slot or mobile game descriptions and keyword lists, including when borrowed into French or Spanish. The word itself is the cue; upper/lower case and the praise or complaint around it do not matter. Near misses: 'play', 'game', 'player' or 'playing' alone, or talk of video games that never uses 'gameplay'.",
+"confidence": "high"
+},
+"U019": {
+"explanation": "Fires when a rare word or name, split into several pieces, is being repeated after an earlier mention: the marked token is the first piece or an inner piece just after the start of the repeat (Wester-w-elle, J-w-ala, z-ill, R-int-eln, Ch-app-ell, P-ric-eline, nam-elist, Sp-oolupPercentage). It looks like copying or induction, where the rest of the word is already fixed by its earlier appearance. Language and subject do not matter; German, Spanish, English and code all work. The first mention of a rare name, or repeats of ordinary single-token words, would not fire.",
+"confidence": "high"
+},
+"U020": {
+"explanation": "Responds to the word or token 'Joined' (also 'joined'). Typical case is the forum user-profile field 'Joined: Aug 10, 2001', next to Posts, Location and Group, but it also fires on date_joined, joinedload, a variable named joined, a table column headed 'Joined', and 'Joined by her brother'. The past-tense form 'joined' is what is needed, not the forum setting, though the capitalised profile label is strongest. Other join forms, or forum fields without it, should be weak.",
+"confidence": "high"
+},
+"U021": {
+"explanation": "Responds to the second occurrence of a noun in a reduplicated 'X preposition/conjunction X' construction: bag after bag, menu to menu, boxes upon boxes, pages and pages, year after year, city to city, generation after generation, horas y horas. It fires on the repeated word itself, when it completes the pattern expressing succession, quantity or movement through many; even 'Faber and Faber' triggers it. The topic does not matter; 'X to Y' with different nouns, or simple repetition without the linking word, would not fire.",
+"confidence": "high"
+},
+"U022": {
+"explanation": "No clear pattern. Fires on fragments inside unusual terms, codes or names: cyc|loid, qooxd|oo, AB|5|40, ad|ju|vant, II|C, Marvell MMP2, T|IP|3P, Xu N|ings|heng, a garbled OCR 'flop 1', 'b * m * m'. Best guess: a middle or late subword/digit piece of a rare technical term, acronym-number code or transliterated name, where pieces or letters are often doubled or strung together. Ordinary prose made of common whole words should not fire.",
+"confidence": "low"
+},
+"U023": {
+"explanation": "Responds in Batman and DC story or game text to names of places, institutions or characters within the shared world, usually at the first piece or just before the name: Batcave, Wayne Manor, Arkham Asylum, Metropolis, \"DC\" (Universe, Comics), Two-Face, Grodd. It wants a plot-summary or cast-description passage with Batman context and a setting or lore name coming up, such as \"caverns beyond the Bat|cave\". Generic action narration in the same story with no proper noun, or the name of a real city, should be weaker, as should non-DC heroes.",
+"confidence": "high"
+},
+"U024": {
+"explanation": "Responds to repetition and counts of occurrences: how many times something has been done, or being a repeat, regular or frequent doer. Cues include 'host and finish 10 races', hat-trick, games played, repeat offender, frequent flyer, regular work, number of reviews posted, a boxer's record (26-1-1), a seller's track record, a pattern across incidents, and 'repeatedly' or 'continued committing crimes' in Japanese. Works across languages and topics. Needs an accumulated tally or habitual recurrence of acts; a plain quantity of objects or a single event should not fire.",
+"confidence": "medium"
+},
+"U025": {
+"explanation": "Responds to 'list' or '-l' as a command-line option or subcommand: '--list', '-l', 'git stash list', 'git notes list', '--list-devices', typically as a quoted string in subprocess or argparse code. The token is usually the bare letters right after the dash(es) or opening quote. A second, unrelated trigger is the second piece ('iron') of the name Chiron in plot summaries. The plain word 'list' in prose, or Python list variables, would probably not fire.",
+"confidence": "medium"
+},
+"U026": {
+"explanation": "Responds to Python machine-learning or reinforcement-learning research code: training scripts with policy networks, Atari envs, GAN/VAE/MNIST, CIFAR10 configs, Theano/TensorFlow/Sonnet/Blocks layers, optimizer hyperparameters. The marked token varies (keyword arguments such as num_classes or render_eval_paths, name parts, a 'from', 'fig', 'data', 'Monitor'), so the cue is the deep-learning code context, not a given word. Comments, licences and file headers within such files also fire. Web, GUI or unit-test Python code and prose about AI should fire weakly or not at all.",
+"confidence": "medium"
+},
+"U027": {
+"explanation": "Fires on the second piece of \"Nightwing\" (Night + wing), the name of Batman's former sidekick Dick Grayson, in any Batman plot, game or cast text. Surrounding Robin, Batgirl or Red Hood context is common, and the word comes at any position in the sentence. A weaker secondary response is the ending of Japanese names such as \"As|uka\" and \"dais|uke\" (Asuka, Daisuke). Plain \"night\", \"wing\", or other sidekicks such as Robin or Batgirl should not trigger it.",
+"confidence": "high"
+},
+"U028": {
+"explanation": "Responds to the name 'Joker' as the Batman villain, firing on the final or main token of the name, with or without 'the', including 'Jokerz'. Typical contexts are film, comic and game plot summaries in which he terrorises Gotham, uses toxin or dies. Needs the name itself; other Batman characters or 'he' referring to him are not marked. One weak outlier (Emperor Nero) suggests a slight response to other notorious villain names; a playing card joker or someone who jokes is probably a near miss.",
+"confidence": "high"
+},
+"U029": {
+"explanation": "Responds to Barcelona: the city's name in any language or script (Barcelona, Japanese and Chinese transliterations, Russian case forms), usually on the last or middle name piece, FC Barcelona or Barca as the football club, and closely associated things such as Gaudi. It is driven by the concept rather than the spelling. Other Spanish cities or clubs (Madrid, Sevilla) without Barcelona should not fire.",
+"confidence": "high"
+},
+"U030": {
+"explanation": "Responds to the name 'Batman' itself. Fires on the token 'Batman' (also 'Batmans') in comics, film plots, game cast lists, trailers and even a list of favourite movies, in English or French, with or without quotation marks. It does not need Bruce Wayne, Gotham or any particular event nearby. Near misses: 'Batgirl', 'Robin', other superheroes, 'bat' the animal, or references to the character only as Bruce or 'the Dark Knight'.",
+"confidence": "high"
+},
+"U031": {
+"explanation": "No single clear pattern. The most common case is the last piece of an uncommon split proper name, often a place or surname: Dufres-ne, Scot-ney, Glen-arm, Dhekel-ia, AM-SER, Ub-rique. Other hits are a period, a closing bracket, \"every\", \"mal\" and a French word ending, so topic and language vary widely. Best guess is endings of rare Anglo or European place names and surnames; common words would not fire.",
+"confidence": "low"
+},
+"U032": {
+"explanation": "No single coherent pattern. The tokens are mostly inner or final pieces of rare names and technical terms: magnum, qooxdoo, plantcv, SRTM, dcl, Saldus, Borg, elliptic flow, 'Set Screw', structural-health monitoring. Best guess: the later piece of an unusual proper name or technical compound, often a software library or instrument name repeated in a header or import. Ordinary running prose should not fire.",
+"confidence": "low"
+},
+"U033": {
+"explanation": "No clear single pattern. Marked tokens are interior pieces or second words of rare technical or proper terms: API key and certificate prefixes (AIza|Sy, MI|ID), dp|ss, cardi|omy|ocyte, super|posed, Uexku|ll, Ber|tram, SQL Data Warehouse, Sybase IQ, varistor, subobject. Best guess: the continuation of a specialised multi-piece term that is fixed by the preceding piece, in technical or scientific text. Common words in ordinary prose should not fire.",
+"confidence": "low"
+},
+"U034": {
+"explanation": "Fires in source code or documentation of software applications and frameworks, mainly Python with GUI/web plumbing: Django forms, models and template tags, calibre/PyQt modules, pipenv settings, Home Assistant config schemas, widget validation, a WYSIWYG editor description, an ffmpeg mailing list. Marked tokens vary: module or package name parts in imports, help-text strings ('You may provide'), names of options, attributes or widgets. Best guess: application/framework integration code about configuration, options and user-facing text. Numerical or machine-learning code and ordinary prose should not fire.",
+"confidence": "low"
+},
+"U035": {
+"explanation": "Two linked cues in superhero text. The main one is \"Robin\" as Batman's sidekick (Jason Todd, Dick Grayson), especially when introduced as partner, in apposition or in brackets. The other is the second word of a big comic-crossover title: Infinity War, Civil War, Infinite Crisis, Avengers: Endgame. The token is the name or the last title word itself; Batman and other heroes in the same passages do not fire, and neither should robin the bird, though Civil War fires even for the real conflict inside a Batman plot.",
+"confidence": "high"
+},
+"U036": {
+"explanation": "No coherent pattern. Tokens are largely whitespace, punctuation, operators or routine continuation tokens in Python source (+, quotes, 'r' in lambda r:r.endpoint, indentation after a line, MSG_OK), with a few from technical or general prose (dislocation, 'LETTER A WITH GRAVE', 1990s, friend's). Best guess: a weak response to low-content, predictable continuation tokens in code or specification text, such as blank indentation between statements or a second element that repeats an earlier one. No topic needed.",
+"confidence": "low"
+},
+"U037": {
+"explanation": "Appears to respond to several unrelated items. The clearest are the abbreviated title 'Rep.' before a US House member's name in political news (also a Spanish 'congresista'), the 'pin' in the villain name Kingpin, 'Axis' in Axis Chemicals / Axis plant from Batman summaries, the second piece of the team name Gr|izzlies, and 'Combine' in NFL Combine. It needs these specific names rather than a shared meaning; 'Sen.' titles, other villains or other teams would not necessarily fire.",
+"confidence": "medium"
+},
+"U038": {
+"explanation": "Weak pattern. The clearest case is the '-ain' of 'Mark Twain' (humorist quoted, or Samuel Clemens's house); the others are mostly final subword pieces of names or nouns: Kas|hev|, Ale|man|, meteor|oid|, do|ves|, glPointParameter|f|, Active|X|, plus some stray words (political 'science', 'squeeze', 升, 劇). Best guess: the completing piece of a split proper name or uncommon noun, with Mark Twain strongest. Mentions of other authors by whole-word names, or ordinary full words, should generally not fire.",
+"confidence": "low"
+},
+"U039": {
+"explanation": "Loose pattern: text about pop-culture franchises such as anime, superhero films, comics and video games, often promotional or cast information (air dates, trailers, voice casts, character and actor lists). The marked token varies and is often a small one: a space or \"(\" before an actor name or date, \"at\", \"him\", \"don\", \"Man\", \"Animated\", a list comma. Subject seems to be what matters, for instance Boruto, Dragon Ball, Iron Man, Spider-Man and the Green Goblin, or Batman game casts. General news or non-geek entertainment would probably not fire it.",
+"confidence": "low"
+},
+"U040": {
+"explanation": "Mixed pattern: fires on a small set of unrelated word tokens, chiefly 'one' (as pronoun or determiner: 'Can one legitimately', 'one count of', 'One concerns'), 'upon', 'obey/obeying', '@' inside text (investors@kbr.com, tildad@s) and the cat emoticon '=^..^='. Many contexts are formal, legal, older or sermon-like prose (court opinions, contracts, 19th century writing). Best guess: 'one', 'upon' or 'obey' in formal or legal English, plus the @ sign; a plain modern sentence with the digit 1 or 'on' should not fire.",
+"confidence": "low"
+},
+"U041": {
+"explanation": "No coherent meaning. Fires on partial or rare byte pieces (broken emoji or rare CJK characters), on the middle character of fixed multi-character Chinese or Japanese terms (Jingwei in 'Jingwei fills the sea', Xinmin, ATM, needle idiom), and on 'man' in the surname Gross|man in film plot summaries; also 'Court' and 'theme' in formulaic document headers. Best guess: the second or middle token of a tightly bound fixed name or compound, especially a rare Chinese character inside a set name.",
+"confidence": "low"
+},
+"U042": {
+"explanation": "Responds to the auxiliary verb 'have' of the present perfect. Fires on Spanish ha/he/hemos before a past participle ('se ha preparado', 'ha expresado', 'ya hemos tenido', 'He compartido') and on English 'have'/''ve', especially inverted in questions ('What have your thoughts been?', 'How healthy have your choices been?', 'Where Have You Been'). It does not need a topic; biographical and news Spanish is typical. Near misses: possessive 'have' or 'tener', simple past tense, 'haber' as existential 'hay', or the participle itself.",
+"confidence": "high"
+},
+"U043": {
+"explanation": "Fires at the very beginning of a document, on roughly the second or third token and just after any leading whitespace. Typical cases are the opening lines of Python files (\"import os / import json\", \"from typing import\", \"# Copyright\", \"# coding: utf-8\"), but the openings of Russian and Japanese pages fire too. Position at the start is what matters, with a code header or import block the most frequent content. The same import or copyright lines in the middle of a file would not fire.",
+"confidence": "high"
+},
+"U044": {
+"explanation": "Responds to youth and community civic organisations in the American heartland style: 4-H, Boy and Girl Scouts, county and state fairs, agricultural shows and livestock prizes, merit badges, St John first-aid cadets, local agricultural societies. Strongest on '4-H' (the 4 or H token) and on 'county fairs'. It also leaks onto leading digits (40 credit unions, $50 minimum, 131 years) and cooperative or member societies such as credit unions. Needs the fair / scouting / 4-H setting; schools, sports clubs or ordinary farming are near misses.",
+"confidence": "medium"
+},
+"U045": {
+"explanation": "Responds to the names of Batman-universe characters, especially villains and allies, in plot summaries: most strongly the middle piece of Sc|are|crow, also the Night of Nightwing, the F|ace of Two-Face, and Hunt|ress. It fires on a name sub-token with the Batman/Gotham context around it. It is not triggered by the literal words scarecrow, night or face outside that setting, and other names in the same passages (Joker, Penguin, Riddler, Alfred) do not appear to be the peaks.",
+"confidence": "high"
+},
+"U046": {
+"explanation": "Fires on a short trailing or inner subword piece completing an unusual name, brand or acronym: Nanower|k|, NTP|C|, Tim|ex|, libq|tile|, sal|ome|, LOG|O|, Un|ile|ver, B|CC|, Zentru|ak|, климак|тер|. The topic, language and whether it is code or prose do not matter. The cue appears to be the token that finishes a rarely seen proper name or identifier whose beginning could have continued in another way. Common words that are single tokens should not fire; overall coherence is limited.",
+"confidence": "low"
+},
+"U047": {
+"explanation": "No coherent pattern. Most marks fall on the last or an inner piece of a rare compound, identifier or name: integr-ador, priority-q, criss-cross, url-find, fmin_cob-yla, py-uv, O'Le-ary, a character of a Chinese given name, Gemeinschaftsb-ade-zimmer, Jeffrey Campbell. They mix Python code with news, blog, German, Chinese and Japanese text. Best guess is completing an unusual invented or technical name or surname, with no topic needed.",
+"confidence": "low"
+},
+"U048": {
+"explanation": "Responds to the final or inner piece of an unusual, invented or foreign name split into several tokens, mostly in source code: software package names in headers and imports (PyGMI, Ginga, pyrevit, YaliDialog, Pubnub, reqparse, Internap) and surnames or handles of programmers (Prescher, jlewi). Especially a repeat of a name within a licence header or import block. Also one foreign festival name (Sankranti). Common library names or ordinary words in code should not fire.",
+"confidence": "medium"
+},
+"U049": {
+"explanation": "No coherent pattern. Passages mix biotech collaboration news, licence headers, Python imports, network plugin code, pest-control and virus research, and bird watching; marked tokens are ordinary function words, punctuation and identifiers. Best guess: technical or institutional text containing named entities with acronyms or specialised compounds (HLX01, APG-2575, ODL, NUDT, SpltNPV, bgpvpn, iris), with weak firing on connective tokens near such names or at listing/pairing points ('a pair of', 'complex and').",
+"confidence": "low"
+},
+"U050": {
+"explanation": "Fires mostly in Japanese text at the start of, or inside, a katakana loanword, on a partial-byte piece of a katakana character: |カ|ルティエ (Cartier), US|ド|ル (dollar), ロ|ーカ|ル (local), |ユ|ーロ (euro), インターネット|ポ|イント, |サ|イクル, ビュ|ーア|. Contexts are commercial, hotel, travel, spam or machine-translated web pages, but the cue is the rare split katakana character rather than the topic. It also fires on the comma after 'Collect eggs' in the Dragon Cave boilerplate and a few odd code characters. Plain kanji or hiragana text, or katakana in common whole tokens, should not fire.",
+"confidence": "medium"
+},
+"U051": {
+"explanation": "Fires on the final piece of a proper name, usually a person's surname or a place, completing a name that needs several tokens: Bon-ham, Chris T-abor, Bill We-ir, Brajk-ovich, Papazogl-ou, Dain-ius, North Pemb-roke, Wang Li-jun, Neil Wood and Faneuil Hall in foreign scripts, Songandapr-ayer, Four-teenth Amendment. News, sport, politics and lists of towns all work, in English, Chinese or Japanese. It does not need a topic, but common nouns and single-token first names would be near misses.",
+"confidence": "medium"
+},
+"U052": {
+"explanation": "Strongest on the second 'AM' in the divine name 'I AM THAT I AM' / 'I AM WHO I AM' (Exodus 3), that is, a self-echoing phrase closing on its repeated word. Beyond those two there is no clear theme: digits in DOIs or convention numbers, code class names, 'Revit Architecture', 'English intonation', 'napping', 'ABSTRACT:'. Best guess: repetition of a word or piece already used shortly before (nap...napping, intonation...intonation, 'I am...I am'); the biblical phrase is the only reliable trigger.",
+"confidence": "low"
+},
+"U053": {
+"explanation": "Most strongly responds to the space token between 'quarter of' and a year in business reporting: 'in the fourth quarter of 2019', 'the first quarter of 2010'. It needs an ordinal quarter plus 'of' immediately before the four-digit year; other dates ('in 2019') or 'quarter' without a year should not fire. Weaker, unrelated firing occurs on the middle character of the Chinese name Hu Jintao, 'protection' in witness protection program, and pieces of multi-token names such as Guillain-Bar|re.",
+"confidence": "high"
+},
+"U054": {
+"explanation": "No coherent pattern. Marked tokens are unrelated: 器 in 互感器, ' e' of 'e.g.', 'the' before nematode, '>' in numpy code, 'The' Pitching Academy, est|rellas, Chal|de|an, テレ|ハ|ンドラー, 恐怖, gi|ard|iasis, Start|seite, l'| before IRA. Weak best guess: an article, determiner or first/middle piece of a specialised noun phrase as the passage names a particular specific thing (an organism, institution, device, church or group). Expect only erratic firing.",
+"confidence": "low"
+},
+"U055": {
+"explanation": "Responds to alarms, alerts, timers and notification sounds: an alarm clock going off, snooze or wake-up apps, loud chimes, phone beeps and ringtones, reminders, and apps that alert you. The marked token is often a small word after the alarm idea (\"the\", \"an\", \"off\", \"my\", a comma) rather than the alarm word itself, so topic matters more than the token. It works in English, Russian, French, German and Vietnamese. Plain clocks, phones or sleep with no sound or alert would not fire.",
+"confidence": "high"
+},
+"U056": {
+"explanation": "Responds to the later piece of an uncommon surname or name broken into word pieces: Mark Watney at 'ney' (strongest, The Martian plot summaries), Kaguya, John Clute, Tecumseh, St Venant, Rolle. It also fires on similar subword completions in code or catalogue terms (odeint, arraysize, LC Classifications) and in garbled OCR. Needs a rare multi-token name at its completing piece; the Martian astronaut is the clearest case. Common first names or single-token words should not fire.",
+"confidence": "medium"
+},
+"U057": {
+"explanation": "Responds to DC Comics superhero references beyond Batman himself: 'Justice' or 'League' in Justice League, 'DC' in DC Universe or DC Comics, 'Superman', 'Diana' (Wonder Woman), League of Assassins. It usually appears in comic, film or game synopses with Batman, Luthor or Zod nearby, but the phrase 'Justice League' fires even in an unrelated list of slot games. Gotham villains, Batman's own name, or Marvel heroes are not enough.",
+"confidence": "high"
+},
+"U058": {
+"explanation": "Responds to experimental nuclear, radiation and high-energy physics text: gamma or X-ray spectrometry, neutron detectors and reactors, proton/heavy-ion beams, shielding, Monte Carlo transport codes, cosmic neutrinos, X-ray telescopes, and related analysis code (Sherpa, energy/time/IRF settings, collider runs, astrophysical plots). The marked token varies (geometries, Monte, shielded, 'detector de neutrones', mesurant), so the subject is the cue, in any language. It does not need particular words. Near misses: generic engineering, chemistry or software text with no detector, beam or radiation-measurement setting.",
+"confidence": "medium"
+},
+"U059": {
+"explanation": "No single pattern. Hits are scattered across code (a repeating key list, a property named \"section\", \"rows\", \"domotic-z\"), licence text, sports news (Will Brooks, NLL, indoor soccer), an obituary, a server product page and a news-wire dateline. The marked token is often the second element of a name or a list item (Web Server, Newsfile, N-LL, A-ging, Will Brooks). Best guess is the continuation of a short proper name or an entry in a patterned list.",
+"confidence": "low"
+},
+"U060": {
+"explanation": "Responds to Greta Thunberg and her surrounding themes: her name (Greta, Thunberg, even Thunbergia or another Greta), 'How dare you', climate activism (Extinction Rebellion, An Inconvenient Truth, climate crisis concert, climate change) and adjacent left-wing politics (Alexandria Ocasio-Cortez, boycott and divestment). Fires on the identifying word itself and works across languages. 'How dare' in an unrelated joke also fires, so the catchphrase or name alone is enough. General environmental or nature text, or mainstream politicians, are near misses.",
+"confidence": "high"
+},
+"U061": {
+"explanation": "No coherent pattern: marked tokens include a whitespace token, 'the', digits inside years or an exponent, 'utils', 'sons', 'to', 'In' and word pieces, across blog, code, Bible, bibliography and news text in several languages. Best guess: tokens in or near dates, years and citation or metadata lines (2014, 1790, 7/31/2010, 1978), plus predictable continuations of set phrases ('sons of Israel', 'held on to'). Treat as essentially unpredictable.",
+"confidence": "low"
+},
+"U062": {
+"explanation": "Responds to supporting-character names, or pieces of them, in superhero stories, especially Marvel and DC film/TV: Phil |Coul|son, Elek|tra|, S.H.I.E.L|.D|., aunt |May|, Oliver |Queen|, Diana |Prince|, Starling |City|, Col|son|. It even fires on look-alikes in a superhero context, such as 'Mayor' or the date 'May 3' for an Iron Man premiere, which suggests it keys on names like May/Coulson/Elektra/Queen plus a comic-book setting. Prefers secondary allies, love interests and agencies over the headline hero's own name. Near misses: the same words (May, Queen, Prince) in non-superhero text.",
+"confidence": "medium"
+},
+"U063": {
+"explanation": "Responds to comic-book publishing talk: titles, issue and volume numbers, writer and artist credits, reviews, solicitations and story-arc names. Marks fall on \"#\", \"Vol.\" plus number, \"Art:\" in a credit list, creator names (Morrison, Graham Nolan) and the words just before a title or arc (\"at the onset of 'Knightquest'\", \"during the events of\"). Both real-world commentary and plot text that names a story arc work, and superheroes are not required (graphic novels, Archie). Plain in-story superhero narration with no title, issue or creator would mostly not fire; a newsletter issue number (\"#1023\") can.",
+"confidence": "high"
+},
+"U064": {
+"explanation": "Responds to SQL Server and relational database administration, especially backup and restore: filegroup, full backup, 'резервного копирования' (backup), Enterprise Edition licences, full-text catalog identifiers, DB2 version, mysqldump-style backup code. Fires on a descriptive term within the database phrase and works in several languages. A few outliers concern structural steel in towers and bridges and an office tower, so there may be a second 'structural steel / tower' sense. General programming or web text without database administration or backup is a near miss.",
+"confidence": "medium"
+},
+"U065": {
+"explanation": "Responds to weather and seasonal outdoor conditions: wind stinging ears, hot days, blizzards, record temperatures, light winds in forecasts, sunny holidays, breezy days, humid air, lighter evenings, warm-weather items. It fires on words (or the first piece of words such as st|inging, st|inking, bl|izzard) that describe heat, cold, wind or sun, in casual blogs as well as forecasts, and in English, German or Spanish. It needs climate or weather context; the same words used figuratively, or season mentions with no conditions, should fire less.",
+"confidence": "medium"
+},
+"U066": {
+"explanation": "Responds to Python test code: unittest/pytest files, mocks, fixtures, factories and test-case classes. It marks imported names ('import shuffle', 'zip_longest', 'import sys'), '**kwargs'/'*args' and parameters in method signatures or stubs, or a separator in a test import list. The test-file context appears to be what counts, not the library; no-op or mock functions taking *args/**kwargs are especially good. Near misses: non-test Python scripts such as machine-learning training code, and prose about testing.",
+"confidence": "medium"
+},
+"U067": {
+"explanation": "Responds to a student's class year or standing in US high-school and college text, especially athletics: senior, junior, sophomore, freshman, redshirt. The mark is usually on the token just before the year word (\"as a\", \"his\", an opening bracket before So. or Redshirt Senior, \"High School\" before senior). Team rosters, player bios and stat recaps are typical, though a music student or a campus club leader also works. Professional athletes or students described with no class year or school standing would be near misses.",
+"confidence": "high"
+},
+"U068": {
+"explanation": "Responds to blocking versus non-blocking or synchronous execution in programming: the word 'block/blocking/blocks' meaning a call waits until something finishes (BlockingConnection, sock.setblocking(0), show(block=True), 'start and block until', 'reads if the queue is full'). It also fires on synonyms such as synchronously and sync=True, and weakly on raise_on_errors or raise_for_status. Needs the call-behaviour option sense in code or docstrings; block as a chunk of code, a city block or banning a user are near misses.",
+"confidence": "high"
+},
+"U069": {
+"explanation": "Responds to programming text about accessing or naming properties, constants, values or lists through an API: 'constants' in code comments, dbus PROPERTIES / dbus_property, 'create a znode and fetch its value', 'get the list of accounts', iterating over a length, enum value maps, 'throwing exceptions'. It is strongest in Python library or interface code (D-Bus, Tk, shells, wrappers), on the noun or verb for the retrieved or exposed item. Ordinary prose and code doing arithmetic or control flow should not fire; the pattern is loose.",
+"confidence": "low"
+},
+"U070": {
+"explanation": "No clear pattern. Fires on fragments of names or odd tokens: Laura Rie|hl|, Har|row|den, Har|row|, biter|gia|, FARG|O|, (|Author|), free|-run|, 'deg' in a Norwegian string, mojibake 'CafÃƒÆ', <..> tags, RMRB. Best guess: the second piece of an uncommon surname, place or company name, often within lists of names or credits, or a garbled/encoded piece of text. Common whole-word names should not fire reliably.",
+"confidence": "low"
+},
+"U071": {
+"explanation": "No coherent pattern. Passages include Chinese company and blog text, garbled or split characters in Telugu, Hebrew and Hindi, film plot, web boilerplate (\"Jump to content\", \"b-ellow\") and a science docstring. Two hits are the Chinese word for \"years gone by\" (岁月) and one the editor word 小编, so it may lean to Chinese web vocabulary or to multi-byte fragments. Best guess only: the second piece of a split character or of a set phrase such as Robin Hood, initial condition or Jump to content.",
+"confidence": "low"
+},
+"U072": {
+"explanation": "Responds to 'player' in 'Realplayer', above all the Chinese UNICEF video caption '在Realplayer中播放' (play in RealPlayer), where 'player' fires. It also fires on other play/player tokens (REAL PLAYER, Guitar Player, Playmates) and on Chinese 游/遊 (swim, travel, play) and to a lesser degree 點/個 in Chinese prose. Needs a play/player/tour-swim type token, with Chinese text or a media player caption giving the strongest response; sports prose without the word 'player' should not fire.",
+"confidence": "medium"
+},
+"U073": {
+"explanation": "Responds to a suffix piece inside Slavic or similar words, especially n-based endings: Stast|ny (hockey player Paul Stastny), Russian adjective forms with -н- such as Школь|ная and Смольн|инский, the word оде|я|ло (blanket) and оде|я|ние (garment), Czech tém|ěř, немн|огие. German diminutive -lein (Küchlein, Helferlein) also fires. It is about the word-internal suffix token rather than meaning; English words, and whole-token Russian words, would not fire.",
+"confidence": "medium"
+},
+"U074": {
+"explanation": "Responds to cartoon/comic-book character and creator names, with Harley (Quinn) the clearest: 'and |Harley| Quinn kidnapped Tim Drake', 'while |Harley| fell'. Also fires on Joker-related cast text (N|olan| North as the Penguin, Arthur laughing at Arkham), and on comics and cartoons generally: Cos|mo| the Merry Martian of Archie, webcomic artist Pa|uly|, Winsor McCay's dessin anim|é|, |Bl|uto in a Popeye cartoon, a comics podcast. The cue is a comic, animation or Joker-Harley setting, usually on a name. Near misses: live-action drama or prose with no comics, cartoon or villain-sidekick figures.",
+"confidence": "medium"
+},
+"U075": {
+"explanation": "Fires on the idea of a superhero or hero: the word \"superhero(es)\", Chinese 英雄, \"My Hero\" (Academia), and, in Batman summaries, the opening words such as \"Batman\" + a verb like saves, is or begins. Superhero can be literal, a costume or cape, or a metaphor (\"made me feel like a superhero\", \"needed a superhero just like you\"). It seems to want heroism named early or as a concept; villains, or ordinary brave people described without the hero idea, should not do it. In Batman text it is the first or second token of the summary that fires.",
+"confidence": "high"
+},
+"U076": {
+"explanation": "Strongest clear theme is the Bat-Signal: fires on the 'ignal' piece of 'Bat-Signal' when the light appears over Gotham, is lit, unveiled or repaired in a Batman plot summary. Other passages fire on the middle or last pieces of unrelated names and words (imada, Kolcun, celebrarlo, Shah Alam, postmarkup, Tanenhaus, signee), which share only being word-piece completions. Needs 'Bat-Signal' for a sure hit; a plain 'signal' or other Batman gadgets are near misses.",
+"confidence": "medium"
+},
+"U077": {
+"explanation": "Responds specifically to the Batman villain Two-Face: it fires on the final piece 'ace' of 'Two-F|ace', the moment the name is completed, in Batman plot summaries and game or film descriptions. It does not need any particular action, and works with possessives or quoted forms. Other villains (Joker, Penguin, Scarecrow), the name Harvey Dent alone, or the ordinary word 'face' should not fire.",
+"confidence": "high"
+},
+"U078": {
+"explanation": "Responds to gums and dental/periodontal health: fires on 'gum(s)' (bleeding gums, gum disease, teething through the gums), on 'periodontal' and 歯周病, gum 'pockets', and on 'hygien' in dental hygienist. Contexts include dentistry pages, pet oral health, drug side effects with bleeding gums, and Japanese dental text. Needs the mouth/gum/dental-hygiene sense; general hygiene, chewing gum or bleeding elsewhere should not fire, and teeth or dentists alone are weaker.",
+"confidence": "high"
+},
+"U079": {
+"explanation": "No coherent pattern. Marks fall on assorted inner pieces or words in code (\"p-awn\", \"osc\", autore-load, \"e\" in e.g.), Russian, Spanish, German, Japanese and English text (\"solid line\", \"te-or-ía\", \"Self-Organizing Map\", \"capital growth\", \"false lashes\", \"Feature Diagram\"). Several are the first or middle part of a fixed technical compound, and the subject is irrelevant. Best guess is a modifier inside a set compound term.",
+"confidence": "low"
+},
+"U080": {
+"explanation": "Responds in Batman plot summaries to the point just after or around mention of Batman's allies and his double identity: commas, 'and', 'with', 'including', 'him' following Robin, protégé, ward, Nightwing and Batgirl, Alfred, Wayne Manor, or 'Bruce ... as Batman'. Typical: 'his ward, Robin / Dick Grayson', 'the current Robin, Tim Drake', 'At Wayne Manor, Batman', 'As Batman, Terry'. The token is a comma or function word, not the name; the cue is the Batman/Bruce Wayne and family context just before. Villain-only scenes or other superheroes should be weak.",
+"confidence": "high"
+},
+"U081": {
+"explanation": "Responds to rare, odd sub-word pieces in strings that look like noise or specialised codes: OCR-garbled newspaper text, base64 certificates, binary escape data, acronyms such as TUBITAK/UEK|AE, Java flags -X|ms, cyc|loid, Gr|ot|hendieck in Russian, Kum|aran|ath, cross|roads.min.js. No shared topic is evident; best guess is an unpredictable fragment in the middle or end of a low-frequency string. Fluent ordinary prose would not fire.",
+"confidence": "low"
+},
+"U082": {
+"explanation": "Responds to the word or stem 'penalty' in any sense and several languages: football penalty kicks and shoot-outs (penalti, French 'un penalty'), L1/L2 regularisation penalties in code, the statistical ペナルティ term, cancellation penalties, NCAA sanctions, and the penalty for sin in religious text. The word itself is the cue, on 'penalty' or the 'alt(y/i)' piece after 'pen'. Near misses: punishment, fine, sanction, free kick or regularisation without the word penalty.",
+"confidence": "high"
+},
+"U083": {
+"explanation": "No coherent topic. The marked token is mostly an inner piece of a long, rare or opaque word, abbreviation or identifier: poly-ac-rylamide, SIO-CG-IFADDR, TR-MM, AIza-Sy key text, minec-arts, fé-cond-é, for-ç-age, harp-ia, Falk-ner, sh-amil-sh. It mixes code, French, Japanese and English and needs only an awkwardly split string. Common whole words would not fire, though one hit on an ellipsis suggests noise.",
+"confidence": "low"
+},
+"U084": {
+"explanation": "Responds to clinical and professional medicine text: names of medical specialties, societies, departments and procedures such as prostatectomy, Cardiac Surgery, 'Society for Reproductive Medicine', 'Journal of the American College of Cardiology', 'Environmental Medicine', a psychiatrist and chair at Mayo Clinic, continuing medical education. Fires on the specialty or institution word (Medicine, Cardiology, Surgery, '-ectomy'), prostate cancer surgery being prominent. Odd hits on 'Bruce' in Batman summaries are an unexplained secondary response to that name. Lay health advice or drug names without a specialty, society or procedure are near misses.",
+"confidence": "medium"
+},
+"U085": {
+"explanation": "Responds to the letters '-ond-' / '-nd-' inside names, usually on the piece that contains or follows them: Dioncound|a Traore, Shar|onda, V|ond|rus, Bereg|ond, Mas|and, Akhun|d|ova. A second trigger is code for joining or concatenating: path.join, osp.join, concat, concat_along_batch_dim. The name's nationality does not matter, only the split proper name with that sound; names without 'nd' and generic code operations such as split or transpose should not fire.",
+"confidence": "medium"
+},
+"U086": {
+"explanation": "Responds to the token 'bat' in any sense: the animal (bats, bat caves, white-nose syndrome), bat-themed costume or bat-ladder in Batman stories, a baseball bat ('crack of the bat'), and as the first piece of a longer lowercase word (|bat|on, |bat|htubs, |bat|htime). It needs the lowercase string 'bat' as its own token; the meaning does not matter, though bat/Batman stories are common. Near misses: 'Batman' as a whole capitalised name, 'bath' as one token, 'club' or other flying animals.",
+"confidence": "high"
+},
+"U087": {
+"explanation": "No single pattern, perhaps two small clusters. Two Russian cases mark a unit word placed before its number to mean \"about\" (килограмм 30, месяца за 2), and two concern central-bank easing (Fed keep buying bonds; 金融緩和). The rest (a Chinese law number, \"look at other dictionaries:\", eating the Lord's bread, a court date line, \"dream-sharing\", is_integer, 犹太) share nothing evident. Best guess is the word before an approximate number or bond-buying and monetary-easing text.",
+"confidence": "low"
+},
+"U088": {
+"explanation": "No coherent pattern. Tokens are in code comments and docstrings, headers, and mixed-language text (submissions in a LeetCode URL, '/*', 'Question:', 'Presentation transcript', autosave, meminfo, polyclonal, Chinese, Japanese and Greek pieces). Best guess: a predictable continuation token near the start of a document or in a header, docstring or template phrase, such as a shebang newline, 'Presentation transcript' or a LeetCode problem link. No topic needed.",
+"confidence": "low"
+},
+"U089": {
+"explanation": "Responds to the final 0 of a two-decimal number, above all the last digit of a price: 0,00 EUR, 1,80 €, 75,00 Euro, 20,70 €, 40.00. It is strongest with European comma decimals and a currency sign or word following, in French, German or Russian commercial text, but a dot decimal and a non-price measurement (1.20 m) also fire. It needs a trailing zero after the first decimal digit; whole numbers such as 100 or prices ending in other digits should not fire.",
+"confidence": "high"
+},
+"U090": {
+"explanation": "Responds to feedback saying that an answer, review or suggestion was helpful: '|found| this review helpful', 'You found this |helpful|', 'If you find it |useful|, please share', Spanish 'muy |útil|', German 'f|and| diese Antwort hilfreich', 'Sehr guter Hinweis'. More weakly, it fires in stories where someone's suggestion or idea is received and takes effect ('Don |happily| agrees', the website |quickly| becomes popular, a vision impressing |Zuckerberg|, a suggestion that begins to |affect| him). The shared cue is uptake or evaluation of a suggestion or contribution. Near misses: the content of a review with no helpfulness rating, or helping someone physically.",
+"confidence": "medium"
+},
+"U091": {
+"explanation": "Responds to blockbuster film text about heroes and spies, above all live-action Batman films: plot summary of the Nolan-era stories (Bruce, Ra's al Ghul, Dent, Gotham) and cast or role reporting (Michael Keaton, Brosnan's James Bond, Tom Holland as Spider-Man, \"reprised the role\"). Marks fall on names being completed (Ra's al Gh-ul, Ke-aton, N-olan) or on small words just before a name or role (\"the\", \"his\", \"Bruce\"). It wants a franchise with actors and recurring roles, or a film plot of that kind. Comics-only trivia or non-franchise film would likely be weaker.",
+"confidence": "medium"
+},
+"U092": {
+"explanation": "Responds to the finishing piece of an uncommon project or author name in source-file headers, mostly Python: 'Luc Saffre', 'Rumma & Ko', lino, kiwi, gaphor, Tix, Chris Tabor, typically in a copyright comment, licence line or module path near the top of the file. Needs a rare name split into pieces, with the copyright or licence header helping; well-known company names or ordinary code identifiers should not fire. A few prose or plant-name outliers (Thymelaeaceae) are weak.",
+"confidence": "medium"
+},
+"U093": {
+"explanation": "Responds to the generic noun that follows a specific name in a title or first line at the very start of a document: '# Zephyr documentation build configuration file' (the Sphinx conf.py header, by far the most common), 'Samurai Girl Gameplay', 'Tiger Woods PGA Tour 08 Cheats', 'Concession Manager jobs', 'Carrion Crown 5th Edition', '6 BITCOIN to'. The cue is opening heading plus named subject plus the category word saying what kind of page it is. The same nouns in mid-document running prose should not fire.",
+"confidence": "high"
+},
+"U094": {
+"explanation": "Responds to the language of social and human services, particularly substance-abuse treatment and rehabilitation: rehab programmes and facilities, drug-free living, addiction assessments, SMART Recovery self-management, child protection and social inclusion, disability insurance, advocacy, German social-work support for securing a livelihood. It tends to mark the head noun of an agency-style phrase (facility, management, inclusion, insurance, infrastructure, living). Any language works, and heritage 'management services' also fires, so the institutional service-provider register matters. Near misses: personal stories of drug use or medical descriptions with no service, programme or agency wording.",
+"confidence": "medium"
+},
+"U095": {
+"explanation": "No coherent pattern. A small share are science or technical terms beginning or continuing inside a word (cond-ense, cond-ensation trails, neut-rons, quaternion, tank cars), and gas or condensation appears twice. The others are code (\"nll(p\", class Post-DevelopCommand, a comment break), names (AP-X, Los Will-ows, AB-N) and a blogger's \"here goes\". Best guess is physical-science or technical compounds, especially condensing or condensation.",
+"confidence": "low"
+}
+}
