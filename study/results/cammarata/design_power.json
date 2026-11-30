@@ -1,0 +1,60 @@
+{
+ "per_group": {
+  "batman": {
+   "n": 29,
+   "vs_near": 0.9814,
+   "vs_common_pool": 0.9857,
+   "score": 0.9835,
+   "sd": 0.0308
+  },
+  "random_pole": {
+   "n": 30,
+   "vs_near": 0.9587,
+   "vs_common_pool": 0.9754,
+   "score": 0.967,
+   "sd": 0.0919
+  },
+  "random_direction": {
+   "n": 31,
+   "vs_near": 0.9458,
+   "vs_common_pool": 0.9104,
+   "score": 0.9281,
+   "sd": 0.1155
+  }
+ },
+ "power_batman_beats_direction": {
+  "n=32": {
+   "gap x 1": 0.887,
+   "gap x 0.75": 0.621,
+   "gap x 0.5": 0.307
+  },
+  "n=40": {
+   "gap x 1": 0.915,
+   "gap x 0.75": 0.715,
+   "gap x 0.5": 0.332
+  },
+  "n=48": {
+   "gap x 1": 0.937,
+   "gap x 0.75": 0.75,
+   "gap x 0.5": 0.405
+  }
+ },
+ "low_confidence": {
+  "batman": {
+   "n": 29,
+   "low": 2
+  },
+  "random_pole": {
+   "n": 30,
+   "low": 5
+  },
+  "random_direction": {
+   "n": 31,
+   "low": 23
+  }
+ },
+ "low_confidence_fisher_p_vs_direction": {
+  "batman": 6.750219007557823e-08,
+  "random_pole": 8.160447227685235e-06
+ }
+}

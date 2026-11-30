@@ -68,15 +68,14 @@ Two short sessions on one rented GPU: about 1 hour to collect top passages and a
 - **Part 2: 90 of 96 units.** One writer was stopped by a safety classifier while on six units and did not produce them; they were not retried.
   Their groups are in `results/cammarata/units.json` (the `blind` ids absent from `part2_texts.json`), logged before scoring. Every other unit
   has 5, 5, 5 and 1 texts. Random directions are scored without the gate rule, as planned.
-- The hold-out check on word overlap is the same as for the 8B items: none was used to choose texts.
 
 ---
 
 ## Results (30 November 2026; verdicts computed by `analyze.py`, written before scoring)
 
-**Part 1 replicates.** 39 random Qwen3-32B neurons, explanations from the gallery, 10 blind texts each written here. Should-fire texts
+**Part 1 replicates.** 39 random Qwen3-32B neurons, explanations from the gallery, 16 blind texts each written here. Should-fire texts
 fire strongly 95.9% of the time (published 76%), near misses 11.3% (11%), distant texts 0% (1%). Won 38 of 39, tied 1 (published
-164 of 183). A neuron fires strongly on other neurons' should-fire texts 0.2% of the time. Against the gallery's own peak values the rates
+164 of 183, tied 15, lost 4). A neuron fires strongly on other neurons' should-fire texts 0.2% of the time. Against the gallery's own peak values the rates
 are 95.4%, 6.2% and 0%. The blind maximum beats the best of 4.2 million tokens in 74% of cases. `summary.json`.
 *Reading it:* the published explanations predict strong firing here, in independent hands. It does not show that each neuron has
 one job, or that superposition is absent. The gallery's explanations were written after its own probing, so they were
@@ -96,7 +95,7 @@ p < 0.05, and are within 10 points of random poles) fails: 80.0 against 73.5 poi
 and directions, having no gate and being dense, exceed it on 29% of unrelated texts. A threshold-free specificity score (a unit's own texts
 outrank other units' texts) is 0.963 (Batman), 0.974 (random poles) and 0.899 (directions): neurons exceed directions (p = 0.004 and 0.002),
 Batman poles do not differ from random poles (p = 0.76). The agents' own labels say the same: 23 of 31 directions, 2 of 29 Batman and 5 of 30
-random poles got a low-confidence explanation (Fisher p < 0.00001). These were found after seeing the results, so they need a new test.
+random poles got a low-confidence explanation (Fisher p < 0.00001; `design_power.json`). These were found after seeing the results, so they need a new test.
 
 **Batman's "core" contains units that are not about Batman.** Of the 32 Batman poles, 9 have no Batman passage among their 12 strongest in the
 pool, and the explanations of 7 of the 29 tested are about something else (Barcelona, SQL Server, nuclear physics, weight-loss claims, Python tests). The plan's rule, present in 29 of 32 works, counts any firing above the film bar,
@@ -108,3 +107,7 @@ Qwen3-8B.
 
 **What this does and does not show.** It replicates the published test of neuron explanations. It does not show that the 90% figure holds, that superposition is absent, or that Batman's memes are the same kind of unit as
 any clean neuron. Agents wrote and read the texts, and the pool is 4.2 million tokens, not 10 billion.
+
+**Added 30 November.** The six unwritten units' explanations are ordinary (the name Bruce, "gameplay", Chinese policy prose, institutional services,
+machinery characters, rare sub-words). Some units may lack Batman passages in their top 12 partly because the broad sample is far larger than
+the Batman corpus. The follow-up is in [`PLAN2.md`](PLAN2.md), not yet run.
