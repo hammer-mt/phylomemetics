@@ -8,7 +8,7 @@ HERE = Path(__file__).resolve().parent; STUDY = HERE.parent
 REV = {"qwen3-32b": ("Qwen/Qwen3-32B", "9216db5781bf21249d130ec9da846c4624c16137"),
        "qwen3-8b": ("Qwen/Qwen3-8B", "b968826d9c46dd6066d109eabc6255188de91218"), "tiny": ("Qwen/Qwen3-0.6B", None)}
 DEV = "cuda" if torch.cuda.is_available() else "cpu"
-BS, T = (16, 512) if DEV == "cuda" else (4, 128)
+BS, T = (4, 512) if DEV == "cuda" else (4, 128)
 Z = torch.zeros((), device=DEV)
 works = lambda: [json.loads(x) for x in open(STUDY / "data/corpus.jsonl")]
 
@@ -41,7 +41,7 @@ class Probe:
         for r, x in enumerate(id_lists):
             ids[r, :len(x)] = torch.tensor(x, device=DEV); self.valid[r, :len(x)] = True
         self.fn = fn
-        self.m.model(input_ids=ids, attention_mask=self.valid.long())
+        self.m.model(input_ids=ids, attention_mask=self.valid.long(), use_cache=False)
 
     def encode(self, texts):
         return [self.tok(t, add_special_tokens=True, truncation=True, max_length=T)["input_ids"] for t in texts]
@@ -99,13 +99,14 @@ def pass1(P, OUT):
         ids, sp = spans_of(P.tok, w["sentences"]); B = {}
         def fn(i, h, g, ok):
             hh = torch.where(g & ok[..., None], h, Z)[0]
-            B[i] = [(hh[a:b].amax(0).clamp(0, 65000), (-hh[a:b]).amax(0).clamp(0, 65000)) for a, b in sp]
+            B[i] = [(hh[a:b].amax(0).clamp(0, 65000).half(), (-hh[a:b]).amax(0).clamp(0, 65000).half()) for a, b in sp]
         P.forward([ids], fn)
         for k in range(len(sp)):
             for j, nm in enumerate(("pos", "neg")):
                 mm[nm][row] = torch.cat([B[i][k][j] for i in range(L)]).cpu().numpy()
             row += 1
         sw += [w["id"]] * len(sp)
+    B.clear(); torch.cuda.empty_cache() if DEV == "cuda" else None
     print("batman done", flush=True)
     mx = torch.zeros((2, N), device=DEV); sq = torch.zeros(N, dtype=torch.float64, device=DEV); cnt = [0]
     def fn(i, h, g, ok):
@@ -117,7 +118,7 @@ def pass1(P, OUT):
     e = sorted(P.encode(broad(OUT)), key=len)
     for s in range(0, len(e), BS):
         P.forward(e[s:s + BS], fn)
-        if s % (BS * 50) == 0: print("broad", s, len(e), cnt[0], flush=True)
+        if s % (BS * 200) == 0: print("broad", s, len(e), cnt[0], flush=True)
     np.save(OUT / "mx.npy", mx.cpu().numpy()); np.save(OUT / "rms.npy", np.sqrt(sq.cpu().numpy() / max(cnt[0], 1)).astype(np.float32))
     json.dump(dict(sent_work=sw, tokens=cnt[0], docs=len(e), L=L, H=H), open(OUT / "pass1.json", "w")); print("PASS1_DONE", cnt[0], flush=True)
 
