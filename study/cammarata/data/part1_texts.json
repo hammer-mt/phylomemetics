@@ -1,0 +1,1002 @@
+{
+"L41_N13377": {
+"pole": "positive",
+"fire": [
+"Mix the flour, yeast, salt and warm water, then knead the dough for ten minutes until smooth. Cover the bowl with a damp towel and let it rise until doubled in size, about an hour.",
+"Pétrissez la pâte à pain pendant dix minutes, formez une boule et couvrez d'un torchon propre. Laissez lever dans un endroit tiède jusqu'à ce que la pâte double de volume.",
+"While the dough rose under its tea towel by the stove, my grandmother lit the oven and told me about the village bakery where she had first learned to make bread.",
+"Punch the dough down, shape it into two loaves and place them in greased tins. Let rise again until the loaves crown an inch above the rim, then bake at 375°F.",
+"Den Hefeteig kräftig kneten, zu einer Kugel formen und zugedeckt an einem warmen Ort gehen lassen, bis er sich verdoppelt hat. Der Teig muss mindestens eine Stunde aufgehen."
+],
+"near": [
+"Consumer prices continued to rise in March, with the cost of bread and flour up four percent on the year, according to figures published by the statistics office on Tuesday.",
+"Whisk the eggs and sugar until pale, fold in the sifted flour and pour the batter into a lined tin. Bake for twenty-five minutes and cool on a wire rack before slicing.",
+"The bakers were up long before the sun rose over the harbour, loading trays of finished loaves into the van for delivery to the hotels along the front.",
+"Roll the shortcrust pastry out on a floured board to the thickness of a coin, line the tart ring, prick the base with a fork and chill it for half an hour.",
+"Slice the stale loaf thickly, brush both sides with olive oil and rub with garlic. Toast under a hot grill until golden and serve straight away with chopped tomatoes."
+],
+"far": [
+"The appellate court held that the insurer had waived its arbitration clause by litigating the coverage dispute for eleven months before raising the issue in a motion to compel.",
+"export const selectVisibleTodos = createSelector([selectTodos, selectFilter], (todos, filter) => todos.filter(t => filter === 'all' ? true : filter === 'done' ? t.completed : !t.completed));",
+"Neutron stars spin down as magnetic dipole radiation carries away angular momentum, and occasional glitches reveal the superfluid vortices pinned inside their crusts.",
+"The goalkeeper parried the first shot onto the post, but the rebound fell kindly to the winger, who tapped it home in the ninety-third minute of the final.",
+"Under the treaty of 1648 the delegates recognised the independence of the provinces and fixed the new frontier along the line of the fortresses they had captured."
+],
+"max": "In a large bowl combine the yeast, warm water, flour and salt, and knead until the bread dough is smooth and elastic. Place the dough in an oiled bowl, cover, and let it rise in a warm place until doubled; punch down, shape, and let the dough rise again until doubled."
+},
+"L17_N10171": {
+"pole": "positive",
+"fire": [
+"Recommendation algorithms are often accused of trapping users in echo chambers and filter bubbles, where they encounter only news that agrees with what they already think.",
+"People tend to follow accounts that share content confirming their existing beliefs, and so they rarely see posts that contradict their views or challenge their political opinions.",
+"Social media has made it easy to live inside a filter bubble. Voters on both sides consume information that reinforces their preexisting beliefs and dismiss the rest as propaganda.",
+"Selective exposure theory holds that individuals seek out messages that are consistent with their prior attitudes and beliefs while avoiding information that might create dissonance.",
+"Online forums can turn into echo chambers in which like-minded members repeat the same opinions back to one another, and the group's convictions harden with every thread."
+],
+"near": [
+"The anechoic lab sits next to a reverberant echo chamber, a tiled room where engineers in the 1950s added natural reverb to vocal tracks by placing a loudspeaker at one end.",
+"The newsletter deliberately sends readers one article each day from a publication they would normally disagree with, so that they meet the strongest case for the opposing side.",
+"The streaming service recommends films similar to the ones you have already enjoyed, matching genre, cast and running time to your viewing history over the past year.",
+"Social media platforms earned record advertising revenue last quarter, driven by short video and by growth in the number of daily users across Asia and Latin America.",
+"Her religious beliefs shaped the way she raised her children, and the family attended services together every Sunday in the small stone chapel near the river."
+],
+"far": [
+"Sand the tabletop with 120 grit, wipe away the dust with a tack cloth, and apply a thin coat of shellac with long strokes along the grain.",
+"The kidney's proximal tubule reabsorbs about two thirds of filtered sodium, coupled to glucose and bicarbonate transport across the apical membrane of the epithelial cells.",
+"for (int i = 0; i < n; i++) { for (int j = 0; j < n; j++) { C[i][j] = 0; for (int k = 0; k < n; k++) C[i][j] += A[i][k] * B[k][j]; } }",
+"Glaciers carved the valley into a broad trough, leaving hanging tributaries from which waterfalls now plunge several hundred metres to the fjord below.",
+"The mare was entered in the third race at odds of seven to one, and her trainer expected the soft going to suit her after the week's heavy rain."
+],
+"max": "Social media algorithms create echo chambers and filter bubbles, in which users are exposed only to information that confirms their existing beliefs and are shielded from any view that contradicts what they already believe."
+},
+"L32_N13110": {
+"pole": "positive",
+"fire": [
+"The Ninth National Forest Inventory of China reported a total forest area of 220 million hectares and a standing stock volume of 17.56 billion cubic metres.",
+"The State Forestry Administration carried out the second national terrestrial wildlife survey, which counted the wild populations of giant pandas, Siberian tigers and crested ibises in each province.",
+"China has imposed a ten-year fishing ban on the Yangtze River and its major tributaries in order to protect the dwindling wild fish stocks and the endangered finless porpoise.",
+"Korea's Ministry of Environment conducts the National Natural Environment Survey every five years, recording wild plants, mammals, birds and freshwater fish across all the provinces of the country.",
+"Since 1998 the Natural Forest Protection Project has halted commercial logging in the state-owned natural forests along the upper Yangtze and the Yellow River in western China."
+],
+"near": [
+"Volunteers planted 40 million saplings along the desert's edge last spring, part of a reforestation drive that local officials say will stop the dunes from advancing.",
+"The seventh national population census counted 1.41 billion people on the Chinese mainland, with the urban share of residents rising to nearly sixty-four percent.",
+"Transdisciplinary sustainability science treats resource depletion as a wicked problem and calls for adaptive co-management, social learning and the co-production of knowledge with stakeholders.",
+"The city spent three billion yuan cleaning up industrial pollution in the canal, dredging contaminated sediment and connecting riverside factories to a new sewage treatment plant.",
+"The US Forest Service maintains hiking trails, campgrounds and picnic areas in the national forest and charges a small parking fee at the most popular trailheads."
+],
+"far": [
+"The soprano held the final note as the orchestra fell silent, and the audience rose to its feet before the conductor had lowered his baton.",
+"def fibonacci(n, memo={}):\n    if n in memo:\n        return memo[n]\n    if n <= 1:\n        return n\n    memo[n] = fibonacci(n - 1, memo) + fibonacci(n - 2, memo)\n    return memo[n]",
+"My phone's screen went black after the last update and holding the power button does nothing. Has anyone else had this happen with the charger plugged in?",
+"A chord inversion places a note other than the root in the bass, so that a C major triad in first inversion is written with E at the bottom.",
+"He proposed to her at the airport gate with a ring hidden in a box of chocolates, and the whole departure lounge broke into applause."
+],
+"max": "According to the Eighth National Forest Inventory conducted by China's State Forestry Administration, the country's natural forests cover 122 million hectares, and under the Natural Forest Protection Project and the second national wildlife resources survey the state protects and counts its wild stocks nationwide."
+},
+"L33_N17747": {
+"pole": "positive",
+"fire": [
+"Monosodium glutamate, or MSG, gives food an intense savory flavour known as umami, and manufacturers often combine it with disodium inosinate and disodium guanylate to multiply the effect.",
+"To make dashi, steep a piece of kombu in cold water for thirty minutes, bring it almost to a simmer, remove the kelp and add a handful of bonito flakes.",
+"Ingredients: potatoes, sunflower oil, salt, onion powder, yeast extract, flavour enhancers (monosodium glutamate, disodium 5'-ribonucleotides), paprika extract, citric acid.",
+"把鸡肉切块焯水，锅中加入葱姜和高汤，小火炖四十分钟，出锅前放少许盐、味精和鸡精提鲜，这样汤的鲜味会更加浓郁。",
+"Deglaze the pan and pour in two cups of rich chicken stock. A spoonful of miso or a crumbled bouillon cube will deepen the umami and give the sauce a savory backbone."
+],
+"near": [
+"Glutamate is the main excitatory neurotransmitter in the mammalian brain, acting on NMDA and AMPA receptors at the postsynaptic membrane to produce fast depolarisation.",
+"Sprinkle the slices of watermelon with flaky sea salt and a squeeze of lime, then chill them for an hour before serving on a wide platter with mint.",
+"Aspartame and sucralose are high-intensity sweeteners used in diet drinks, and both are several hundred times sweeter than ordinary table sugar by weight.",
+"Beat the butter with the icing sugar and vanilla until light and fluffy, then spread it over the cooled sponge and decorate with strawberries and grated white chocolate.",
+"The company's stock rose six percent after the food manufacturer reported higher quarterly earnings and announced that it would buy back shares worth two billion dollars."
+],
+"far": [
+"The plaintiff's counsel moved to strike the affidavit on the ground that it contained hearsay, and the judge reserved her ruling until after the lunch recess.",
+"Tectonic plates diverge along the mid-ocean ridge, where magma wells up to form new basaltic crust that records reversals of the Earth's magnetic field.",
+"SELECT customer_id, COUNT(*) AS orders, SUM(total) AS revenue FROM orders WHERE created_at >= '2023-01-01' GROUP BY customer_id HAVING COUNT(*) > 5 ORDER BY revenue DESC;",
+"She practised the fingering on the cello every evening, shifting slowly from first to fourth position until the intonation was clean and the bow stopped trembling.",
+"The regiment crossed the river at dawn on pontoon bridges and dug in along the ridge before the enemy artillery had found its range."
+],
+"max": "Umami, the savory fifth taste, comes from glutamate: for a deep dashi stock or broth, add kombu and bonito flakes, then boost it with MSG, yeast extract and a pinch of ribonucleotide flavour enhancers such as disodium inosinate and disodium guanylate."
+},
+"L32_N16883": {
+"pole": "positive",
+"fire": [
+"For centuries leeches were used by doctors to suck blood from their patients, in the belief that bleeding would restore the balance of the four humours.",
+"After the surgeon reattached the severed finger, medicinal leeches were applied to the wound to draw off the congested blood until new veins could grow.",
+"The barber placed a dozen leeches on the sick man's temples and let them drink until they were swollen and dropped off into the basin.",
+"Hirudo medicinalis, a bloodsucking worm found in European ponds, is still bred on farms and is used in hospitals to relieve swelling after skin grafts.",
+"Les sangsues étaient employées par les médecins pour saigner les malades : on les posait sur la peau, où elles suçaient le sang jusqu'à se détacher d'elles-mêmes."
+],
+"near": [
+"Earthworms are used by gardeners to turn kitchen scraps into compost, and a single bin of red wigglers can process several kilograms of vegetable peelings a week.",
+"Mosquitoes feed on the blood of mammals, and the female needs a blood meal before she can lay her eggs in standing water near houses.",
+"Doctors used to open a vein with a lancet and let blood into a bowl, a treatment that probably weakened many of the patients it was meant to cure.",
+"The phlebotomist drew three vials of blood from the patient's arm, labelled them and sent them to the laboratory for a full count and a lipid panel.",
+"Maggots bred in sterile conditions are used by nurses to clean chronic wounds, because they eat dead tissue while leaving the healthy flesh alone."
+],
+"far": [
+"The central bank kept its benchmark rate unchanged at five percent and signalled that it would begin reducing its holdings of government bonds in the autumn.",
+"A monoid is a set equipped with an associative binary operation and an identity element, and every group is a monoid in which each element has an inverse.",
+"The lighthouse keeper's cottage has been turned into a holiday rental with two bedrooms, a wood stove and a wide view over the dunes.",
+"git checkout -b feature/login && git add src/auth && git commit -m \"Add login form validation\" && git push --set-upstream origin feature/login to open the review",
+"Our quarterly offsite will be held in Lisbon, with keynote talks in the morning and breakout sessions on product strategy through the afternoon."
+],
+"max": "Leeches, the bloodsucking worms, were used by doctors to suck blood from patients; a medicinal leech was placed on the skin and used by physicians to drain the blood from the swollen part."
+},
+"L21_N6268": {
+"pole": "positive",
+"fire": [
+"Hard times show you who your real friends are. When I lost my job, half the people I had called friends stopped answering my messages.",
+"While he was rich his house was full of admirers, but when his fortune was gone they all deserted him, and he learned that not one had been a true friend.",
+"In nood leert men zijn echte vrienden kennen. Toen het bedrijf failliet ging, bleven er van al die vrienden maar twee over die nog langskwamen.",
+"患难见真情。在你风光的时候身边的朋友很多，可是当你落魄的时候，才知道谁是真正的朋友，谁只是酒肉朋友。",
+"She was a fair-weather friend, always there for the parties and never there for the funerals. After the illness I finally knew which of my friends were genuine."
+],
+"near": [
+"I met a friend for coffee on Saturday and we talked about her new flat, her cat and the film we are planning to see next week.",
+"Hard times hit the mill towns in the 1930s, and thousands of families left for the coast in search of work on the docks and in the canneries.",
+"Is this a real Rolex or a fake? The seller says the watch is genuine, but the second hand ticks and the engraving on the back looks shallow.",
+"My daughter made three new friends on her first day at school and has already invited all of them to her birthday party at the swimming pool.",
+"To add friends in the app, open your profile, tap the plus sign and enter a username or scan the code shown on the other person's phone."
+],
+"far": [
+"Calcium carbonate precipitates from the warm spring water and builds white terraces, each rimmed with a lip of travertine a few centimetres high.",
+"Torque the cylinder head bolts in sequence to 40 newton metres, then turn each a further ninety degrees and fit the new rocker cover gasket.",
+"void setup() { pinMode(13, OUTPUT); Serial.begin(9600); } void loop() { digitalWrite(13, HIGH); delay(500); digitalWrite(13, LOW); delay(500); Serial.println(\"blink cycle done\"); }",
+"The spectral sequence degenerates at the second page, so the cohomology of the total space is isomorphic to the tensor product of the cohomologies of base and fibre.",
+"The county will repave Route 9 between the quarry and the interstate beginning in May, with single-lane traffic controlled by temporary signals."
+],
+"max": "It is only in hard times that you find out who your real friends are: when the money is gone, the fair-weather friends and false friends desert you, and only the true friends stay by your side."
+},
+"L28_N10548": {
+"pole": "positive",
+"fire": [
+"A single plastic shopping bag is used for an average of twelve minutes, yet it takes up to 1,000 years to decompose in a landfill.",
+"The ban on single-use plastic carrier bags came into force on Monday. Officials said each bag thrown away can take more than 500 years to break down.",
+"Une durée d'utilisation de vingt minutes, puis la poubelle : le sac plastique distribué aux caisses des supermarchés met jusqu'à 400 ans à se décomposer dans la nature.",
+"一个超市塑料袋平均只使用十几分钟就被丢弃，但埋在土壤里需要大约两百年甚至上千年才能完全降解，因此政府推行了限塑令。",
+"Americans throw away 100 billion plastic grocery bags every year. Scientists estimate that a plastic bag will persist in the environment for 500 to 1,000 years before it degrades."
+],
+"near": [
+"She put the apples and the milk into a canvas shopping bag, paid in cash and walked home along the canal with the dog.",
+"The company sells vacuum storage bags that shrink a winter duvet to a quarter of its size, ready to be slid under a bed or on top of a wardrobe.",
+"Glass jars can be recycled endlessly without loss of quality, and a furnace fed with crushed glass needs less energy than one melting sand.",
+"The leather handbag came in a cotton dust bag with a certificate of authenticity, and the seams had been stitched by hand in a workshop in Florence.",
+"The cathedral took more than 600 years to complete, with work on the towers resuming only after the original drawings were found in an archive."
+],
+"far": [
+"The bassist locks in with the kick drum on the one, leaving the guitar to fill the offbeats with short muted chords.",
+"Let G be a finite group and p a prime dividing its order; then by Cauchy's theorem G contains an element of order p.",
+"The senator announced that she would not seek another term and would spend the remaining months on the judiciary committee's pending nominations.",
+"Place the king on g1 and the rook on f1 after castling, then bring the bishop to g2 to control the long diagonal toward the queenside.",
+"His grandmother's letters, written in a careful Sütterlin hand, described the winter crossing of the Baltic and the weeks spent in a camp near Lübeck."
+],
+"max": "Plastic shopping bags are used for just 12 minutes before being thrown away, but each single-use plastic bag takes up to 1,000 years to decompose, which is why many cities have banned plastic grocery bags."
+},
+"L59_N8629": {
+"pole": "positive",
+"fire": [
+"As the old saying goes, the only constant is change, and organizations that refuse to adapt will sooner or later be overtaken by those that do.",
+"Young people should be seen as agents of change in their communities, not as passive recipients of programmes designed by somebody else in a distant capital.",
+"The book traces continuity and change in peasant society from the late Ming to the early Republic, drawing on lineage records and land deeds.",
+"Leaders must learn to embrace change, to manage resistance to change, and to act as catalysts for change within their own teams.",
+"She campaigned as the candidate of hope and change, promising that the election would be a force for change after twelve years of stagnation in the capital."
+],
+"near": [
+"Global climate models project that average temperatures will increase by two to four degrees by the end of the century if emissions are not reduced.",
+"The cashier counted out my change in small coins, four quarters and three dimes, and I dropped most of it into the tip jar.",
+"Release notes: several changes were made to the settings menu, and the layout of the search page has been updated to load faster on tablets.",
+"Press the button to change the channel, or hold it down for three seconds to turn on the subtitles and the audio description.",
+"The transformation of the old factory into apartments took six years, and the first residents moved in shortly before Christmas."
+],
+"far": [
+"Sauté the shallots in butter, add the mussels and a glass of dry cider, cover and steam for four minutes until the shells have opened.",
+"The moth's hindwings are pale ochre with a narrow dark border, and the wingspan measures between 24 and 30 millimetres in both sexes.",
+"Room 214 has two queen beds, a balcony over the courtyard and a small refrigerator; checkout is at eleven and breakfast is served downstairs.",
+"#include <stdio.h>\nint main(void) {\n    int x;\n    scanf(\"%d\", &x);\n    printf(\"%d squared is %d\\n\", x, x * x);\n    return 0;\n}  // reads one integer and prints its square",
+"The ship's bell, recovered from forty metres of water, bears the name of the yard and the year in which she was launched."
+],
+"max": "The only constant is change. Leaders are agents of change and catalysts for change, and the history of any institution is a story of continuity and change."
+},
+"L49_N14189": {
+"pole": "positive",
+"fire": [
+"John deposited $10,000 to open a new savings account that earned 4 percent annual interest, compounded quarterly. If there were no other transactions in the account, what was the amount after six months?",
+"1, 2, 3, 4, 5, 6, 7, 8, 9, 10. Ready or not, here I come! The children scattered behind the trees as he finished counting.",
+"Maria invested $8,000 in an account that paid 6 percent annual interest, compounded semiannually. If she made no other deposits or withdrawals, how much was in the account at the end of one year?",
+"1, 2, 3, 4, I declare a thumb war. 5, 6, 7, 8, try to keep your thumb straight, and no using the other hand.",
+"It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief."
+],
+"near": [
+"The lender raised its mortgage rate again this spring, and many families who had borrowed at a fixed price now face much higher monthly payments.",
+"She was walking home along the canal, humming to herself and thinking about nothing in particular, when a cyclist came round the corner without any lights.",
+"The sequence goes 4, 9, 2, 7, 11 and then repeats in reverse, which is why the engineers call it the ladder pattern in their notes.",
+"Our savings had been sitting in the bank for years, earning almost nothing, so in March we moved the money into a bond fund recommended by my sister.",
+"Those were good days and bad days mixed together, and nobody in the town could decide whether the mine had been a blessing or a curse."
+],
+"far": [
+"Mitochondrial cristae increase the surface area available for oxidative phosphorylation, and their shape is maintained by dimers of ATP synthase along the ridges.",
+"The wool is washed in soft water, carded by hand and spun into a two-ply yarn that the islanders dye with lichen and onion skins.",
+"The goalkeeper's contract includes a release clause of forty million euros, and two clubs from the north are believed to be preparing bids.",
+"Install the shower tray on a bed of mortar, check it with a level in both directions, and leave it overnight before connecting the waste.",
+"The monastery's library holds a tenth-century psalter whose margins are crowded with drawings of hares, snails and bishops."
+],
+"max": "1, 2, 3, 4, 5. John deposited $10,000 to open a new savings account that earned 4 percent annual interest, compounded quarterly. If there were no other transactions in the account, what was the amount of money in John's account 6 months after the account was opened?"
+},
+"L58_N12813": {
+"pole": "positive",
+"fire": [
+"2. Literature Review\n\n2.1 Theoretical Background\nAgency theory predicts that leverage disciplines managers.\n\n2.2 Empirical Evidence\nEmpirical studies have tested this prediction with mixed results.",
+"The model implies that higher minimum wages reduce employment. But predictions are not facts. Empirical evidence from border-county comparisons shows much smaller effects than the theory suggests.",
+"Standard trade theory says that all countries gain from openness in aggregate. Whether they do is a question for data. Empirically, the gains appear to be unevenly distributed across regions.",
+"3 Empirical Strategy\n\nHaving derived the testable hypotheses from the theoretical framework above, we now turn to the data. Empirical identification relies on the staggered rollout of the reform.",
+"So far the argument has been purely theoretical. Empirical support for the hypothesis comes from three panel studies, each of which finds a positive association between trust and growth."
+],
+"near": [
+"The Emperor received the ambassadors in the long gallery, and the Empire's oldest families stood in order of rank along both walls.",
+"Employees are asked to submit their timesheets by Friday. Empowering staff to manage their own hours has been a priority of the human resources department.",
+"Following Bourdieu and Giddens, the author develops a theory of practice in which structure and agency are mutually constituted through everyday routines.",
+"All analyses were performed using Stata 16 and NVivo 12, and figures were produced in R with the ggplot2 package under default settings.",
+"The empirical formula of glucose is CH2O, which gives the simplest whole-number ratio of the atoms present in each molecule of the sugar."
+],
+"far": [
+"The ferry leaves the north pier at half past seven, calls at two islands and returns before dark if the swell allows.",
+"Knit two, purl two to the end of the row, turn, and repeat until the ribbing measures five centimetres from the cast-on edge.",
+"The puppy chewed through the garden hose, two slippers and the remote control before we thought to buy him a proper bone.",
+"He played a late drop shot that died on the clay, and the Argentine, stranded behind the baseline, could only applaud with his racket.",
+"Thunderstorms will move in from the southwest after midnight, bringing gusts of up to ninety kilometres an hour and local flooding in the valleys."
+],
+"max": "2. Literature Review\n\n2.1 Theoretical Literature\nTheory predicts a negative effect of taxes on growth. But theoretical predictions are not facts.\n\n2.2 Empirical Literature\nEmpirical evidence on this hypothesis is mixed. Empirical studies using panel data find small effects."
+},
+"L54_N14003": {
+"pole": "positive",
+"fire": [
+"In the one-shot Prisoner's Dilemma, a defector playing against a cooperator receives the temptation payoff T = 5, while the cooperator receives the sucker's payoff S = 0.",
+"A population of hawks and doves reaches a stable mix: when doves are common hawks spread, and when hawks are common the cost of fighting lets doves invade.",
+"Cooperators on a lattice survive by forming clusters, whereas defectors exploit them along the borders. With b = 1.6 the two strategies coexist in shifting fractal patterns.",
+"A strategy is evolutionarily stable if, when almost everyone plays it, no mutant strategy can invade. Tit-for-tat resists unconditional defectors but can be drifted into by unconditional cooperators.",
+"Under replicator dynamics the fraction of defectors grows whenever their payoff exceeds the population average, so without punishment the public goods game ends with no cooperators left."
+],
+"near": [
+"Natural selection favours individuals that are better adapted to their environment, so that they survive, reproduce and pass their traits on to their descendants over many generations.",
+"Breeders selected the largest rams for generations, and the descendants of those flocks now carry twice as much wool as their wild ancestors did.",
+"The speciation of Anolis carolinensis, Anolis sagrei and Anolis cristatellus across the Caribbean islands has been dated with mitochondrial sequences (Losos 2009; Schluter 2000).",
+"The two firms agreed to cooperate on the new battery plant, sharing the costs of construction and splitting the output equally for the first ten years.",
+"The spy defected to the West in 1961, carrying two suitcases of documents, and was resettled under a new name in a small town in Ohio."
+],
+"far": [
+"Glaze the bisque-fired bowls with the tenmoku, wipe the foot rings clean and fire the kiln to cone ten in reduction.",
+"The hotel's rooftop bar opens at five and serves small plates, natural wines and a short list of cocktails made with local gin.",
+"div.card { display: flex; flex-direction: column; padding: 16px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.2); margin-bottom: 24px; background: #fff; }",
+"The comet's tail, swept outward by the solar wind, was visible to the naked eye for nine nights in the western sky.",
+"The bishop consecrated the rebuilt nave on Whit Sunday, and the choir sang a motet composed for the occasion by the organist."
+],
+"max": "Consider a population of cooperators and defectors playing the Prisoner's Dilemma: mutual cooperation pays R = 3, mutual defection pays P = 1, and a defector who meets a cooperator gets T = 5. A mutant defector can always invade a population of cooperators."
+},
+"L33_N2301": {
+"pole": "positive",
+"fire": [
+"The Levenberg-Marquardt algorithm interpolates between Gauss-Newton and gradient descent by adding a damping term to the approximate Hessian, and the damping parameter is increased whenever a step fails to reduce the residual.",
+"Interior-point methods replace the inequality constraints by a logarithmic barrier and follow the central path, taking one damped Newton step for each reduction of the barrier parameter.",
+"The Robbins-Monro procedure updates the estimate with a noisy observation and a decreasing step size, where the gains satisfy the conditions that their sum diverges and the sum of squares converges.",
+"At each iteration of the Gauss-Newton method we linearise the residuals, solve the normal equations for the increment, and apply a line search to ensure sufficient decrease.",
+"Newton's method converges quadratically near the solution, but far from it a damped step or a trust region is needed to keep the Hessian-based direction from diverging."
+],
+"near": [
+"Projected gradient descent alternates a gradient step with a projection onto the convex set, and its convergence rate depends on the strong convexity constant of the objective.",
+"The proximal operator of the l1 norm is soft thresholding, so each ISTA iteration applies a shrinkage step after the gradient of the smooth term has been taken.",
+"Plain gradient descent moves the parameters a small distance along the negative gradient, and with a step size that is too large the loss will oscillate instead of decreasing.",
+"ADMM splits the problem into two subproblems that are minimised alternately, with a dual update that penalises violation of the consensus constraint between the copies.",
+"Newton watched the apple fall in his mother's orchard at Woolsthorpe and, according to the story he told in old age, began to wonder about the Moon."
+],
+"far": [
+"The wedding guests danced in the barn until two, and the bride's uncle fell asleep on a hay bale with his shoes still on.",
+"The frescoes were whitewashed in 1583 and lay forgotten until a burst pipe in the sacristy brought down a section of plaster.",
+"Feed the sourdough culture twice daily with equal weights of rye flour and water, and keep the jar loosely covered on the kitchen counter.",
+"The province's nurses voted to strike over staffing ratios after talks with the health ministry collapsed late on Thursday evening.",
+"Grey wolves howl to assemble the pack before a hunt, and the chorus can carry as far as ten kilometres over open tundra."
+],
+"max": "The Levenberg-Marquardt method is a damped Gauss-Newton procedure: at each Newton step we solve (JᵀJ + λI)δ = −Jᵀr, increasing the damping λ when the step is rejected, much as an interior-point barrier method damps its Newton steps."
+},
+"L28_N18006": {
+"pole": "positive",
+"fire": [
+"The hour flew by so fast that when the teacher said class was over, I could hardly believe it. Time really does fly when you're having fun.",
+"Every minute in that waiting room felt like an hour. Time dragged, the clock hands seemed not to move, and the day went on forever.",
+"Seven tips to make the workday go by faster: break your shift into chunks, listen to music, keep busy and stop checking the clock.",
+"快乐的时光总是过得特别快，一转眼假期就结束了；而等待成绩的那几天却度日如年，每一分钟都显得格外漫长。",
+"Le temps passe si vite ! Les vacances ont filé en un clin d'œil, alors que la dernière semaine de cours m'avait semblé interminable."
+],
+"near": [
+"The train departs at 9:15 and arrives at 11:40, and passengers are asked to be on the platform at least ten minutes before departure.",
+"A flock of geese flew over the reservoir in a ragged line and settled on the far bank just as the rain began.",
+"The meeting has been moved from two o'clock to half past three on Wednesday, and it is expected to last about one hour.",
+"The new processor runs the benchmark in eleven seconds, nearly twice as fast as the previous model, while drawing a third less power.",
+"He set the kitchen timer for twenty minutes and went to fold the laundry while the potatoes roasted in the oven."
+],
+"far": [
+"The enzyme cleaves the peptide bond on the carboxyl side of lysine and arginine residues, except where the next residue is proline.",
+"Article 14. The lessee shall not sublet the premises without the prior written consent of the lessor, which shall not be unreasonably withheld.",
+"The coat is cut from navy melton with horn buttons, a half belt at the back and a lining of striped cotton.",
+"{\"name\": \"widget-api\", \"version\": \"2.1.0\", \"dependencies\": {\"express\": \"^4.18.2\", \"cors\": \"^2.8.5\"}, \"scripts\": {\"start\": \"node server.js\", \"test\": \"jest --coverage\"}, \"license\": \"MIT\"}",
+"The quarry produced a blue-grey slate that split cleanly and roofed half the farmhouses in the county before it closed."
+],
+"max": "Time flies when you're having fun: the hours with her flew by like minutes, while at work time drags, and every minute feels like an hour that will never pass."
+},
+"L51_N20229": {
+"pole": "positive",
+"fire": [
+"Since ABCD is a rectangle, ∠ABC = 90°, and therefore triangle ABC is a right triangle with its right angle at B.",
+"Let AB be a diameter of the circle and C any other point on it. By Thales' theorem, ∠ACB = 90°, so triangle ACB is right-angled at C.",
+"In right triangle PQR, the hypotenuse is PR. The angle at Q is a right angle, so ∠PQR = 90° and the other two angles are complementary.",
+"Because the altitude AD is perpendicular to BC, we have ∠ADB = ∠ADC = 90°, and quadrilateral with feet D and E is cyclic.",
+"因为四边形ABCD是矩形，所以∠A=∠B=90°。又因为PE⊥AB于点E，所以∠PEA=90°，即△PEA是直角三角形。"
+],
+"near": [
+"In right triangle ABC with legs 6 and 8, the length of the hypotenuse is AB = 10, and the median to the hypotenuse has length CM = 5.",
+"Since ABCD is a rectangle, AB = CD and AD = BC, and the diagonals bisect each other so that AO = OC = OB = OD.",
+"The sides of the triangle are 7, 9 and 12, and the point D divides side BC in the ratio two to one, so BD = 8.",
+"In the equilateral triangle each interior angle equals 60°, and the lines joining the midpoints of the sides form a smaller equilateral triangle.",
+"The photographer held the camera at just the right angle to catch the church tower reflected in the puddle outside the café."
+],
+"far": [
+"The sommelier poured a small taste of the Barolo and waited while the guest swirled the glass and considered the colour.",
+"The virus enters the cell by endocytosis, and acidification of the vesicle triggers the conformational change that fuses the two membranes.",
+"We regret to inform you that your application was not successful on this occasion, and we wish you every success in your future career.",
+"Trotsky left Alma-Ata by train in January 1929 under guard, and was put aboard a steamer for Constantinople at Odessa.",
+"from django.db import models\n\nclass Post(models.Model):\n    title = models.CharField(max_length=200)\n    body = models.TextField()\n    created = models.DateTimeField(auto_now_add=True)"
+],
+"max": "Since AB is a diameter, by Thales' theorem ∠ACB = 90°. Since CD is perpendicular to AB, ∠CDA = ∠CDB = 90°, and since CDEF is a rectangle, ∠CDE = ∠DEF = 90°."
+},
+"L6_N9814": {
+"pole": "positive",
+"fire": [
+"The River Severn rises on the slopes of Plynlimon in mid Wales and flows through Shrewsbury, Worcester and Gloucester before reaching the Bristol Channel.",
+"Severn Trent Water said that repairs to the burst main would be completed overnight and apologised to customers in Coventry for the low pressure.",
+"The township of Severn, Ontario, lies between Orillia and Gravenhurst, and Severn Sound is a favourite with boaters in the summer months.",
+"Surfers gather at Minsterworth to ride the Severn bore, the tidal wave that runs up the Severn estuary on the highest spring tides.",
+"The Severn Valley Railway runs steam trains between Bridgnorth and Kidderminster, crossing the Severn by the Victoria Bridge near Arley."
+],
+"near": [
+"Britain's longest river rises in the Cambrian Mountains, loops around Shrewsbury and passes under the famous iron bridge before widening into a muddy tidal estuary.",
+"Sheffield Hallam University and Oxford Brookes University were both polytechnics until 1992, when the law allowed them to award degrees of their own.",
+"The weather was severe across the county, with several roads closed by snow and seven schools sending their pupils home at noon.",
+"The Thames, the Trent and the Wye all burst their banks after a week of rain, and rescue boats were called out to villages downstream.",
+"The train to Liverpool John Moores and Leeds Beckett campuses was delayed, so the open-day visitors from Nottingham Trent arrived late for the tour."
+],
+"far": [
+"Dissolve the gelatin in hot raspberry juice, let it cool to the thickness of cream and fold in the whipped egg whites.",
+"The eigenvalues of a Hermitian matrix are real, and eigenvectors belonging to distinct eigenvalues are orthogonal with respect to the inner product.",
+"Your subscription renews automatically each month. You can cancel at any time in the billing section of your account settings page.",
+"The samurai's armour was laced with indigo silk, and his helmet bore a crescent of gilded leather above the brow.",
+"Coral polyps expel their symbiotic algae when the water grows too warm, leaving the white skeleton visible through transparent tissue."
+],
+"max": "The River Severn, the Severn Bridge, the Severn Estuary, Severn Trent and the Severn Valley Railway are all named for the Severn, the longest river in Britain."
+},
+"L27_N15531": {
+"pole": "positive",
+"fire": [
+"printf(\"Program finished successfully.\\nPress any key to continue . . .\");\ngetch();\nreturn 0; /* wait for the user to press any key before the console closes */",
+"Console.WriteLine(\"Done. Press any key to exit...\");\nConsole.ReadKey();\n// keeps the window open until the user presses a key and then returns from Main",
+"cv2.imshow('result', img)\ncv2.waitKey(0)  # wait until any key is pressed\ncv2.destroyAllWindows()\n# the image window stays open until the user presses a key",
+"When the copy is complete the installer displays 'Press any key to continue' and pauses. Strike any key and the machine will restart.",
+"@echo off\nxcopy C:\\data D:\\backup /s\necho Backup complete.\necho Press any key to continue . . .\npause >nul\nrem script waits here for a key press"
+],
+"near": [
+"name = input('Enter your name: ')\nage = int(input('Enter your age: '))\nprint(f'Hello {name}, you will be {age + 1} next year.')",
+"button.addEventListener('click', function (event) { event.preventDefault(); form.classList.add('submitted'); console.log('waiting for the server to answer the request'); });",
+"The primary key of the table is an integer column, and every foreign key must point to an existing row or be null.",
+"time.sleep(5)\nresponse = requests.get(url, timeout=30)\nwhile response.status_code == 202:\n    time.sleep(5)\n    response = requests.get(url, timeout=30)  # poll until the job is ready",
+"She dropped the key through the letterbox and waited on the step until a taxi turned into the street with its light on."
+],
+"far": [
+"The heron stood motionless in the shallows for a quarter of an hour before it struck and came up with a small eel.",
+"Parliament passed the Corn Laws in 1815 to keep grain prices high, and they remained in force until Peel secured their repeal.",
+"Apply the retinol serum at night on dry skin, starting with twice a week, and always wear sunscreen the following morning.",
+"The Japanese garden is entered through a low bamboo gate, beyond which stepping stones lead past a stone lantern to the tea house.",
+"Dividends paid by a foreign subsidiary may qualify for the participation exemption where the parent has held ten percent for at least a year."
+],
+"max": "std::cout << \"Press any key to continue . . .\";\n_getch(); // program pauses and waits for the user to press any key\nConsole.WriteLine(\"Press any key to exit.\");\nConsole.ReadKey();"
+},
+"L45_N19244": {
+"pole": "positive",
+"fire": [
+"I thought a thought, but the thought I thought wasn't the thought I thought I thought. If the thought I thought had been it, I wouldn't have thought so much.",
+"A canner can can anything that he can, but a canner can't can a can, can he? So said the canner who can can cans.",
+"How much wood would a woodchuck chuck if a woodchuck could chuck wood? He would chuck as much wood as a woodchuck could chuck.",
+"Peter Piper picked a peck of pickled peppers. If Peter Piper picked a peck of pickled peppers, where's the peck of pickled peppers Peter Piper picked?",
+"Wenn Fliegen hinter Fliegen fliegen, fliegen Fliegen Fliegen nach. Der fischende Fischer fischte frische Fische, und frische Fische fischte der fischende Fischer."
+],
+"near": [
+"Tongue twisters are useful exercises for actors and speech therapists, because they train the lips and the tongue to move precisely between similar sounds.",
+"No, no, no, no, he said, shaking his head again and again. Never, never, never, not for all the money in the world.",
+"You scratch my back and I'll scratch yours. If you are honest with me, I will be honest with you, and we shall get along.",
+"I thought about the matter over lunch. Later in the afternoon, after the visitors had gone, another thought occurred to me and I wrote it down.",
+"Canned tomatoes keep for two years in a cool cupboard, although the flavour is best if they are eaten within the first twelve months."
+],
+"far": [
+"The audit committee reviewed the external auditor's independence and recommended that the board approve the fee for the coming financial year.",
+"Snow leopards inhabit steep terrain above the tree line in the Pamirs and Himalayas, where they prey mainly on blue sheep and ibex.",
+"Bolt the bracket to the joist with two M8 coach screws and hang the pulley from the eye before threading the rope.",
+"Ultraviolet light promotes an electron to the antibonding orbital, weakening the double bond and allowing rotation to the trans isomer.",
+"The museum is closed on Mondays. Tickets cost twelve euros for adults and six for students, and children under ten enter free."
+],
+"max": "How many cans can a canner can if a canner can can cans? A canner can can as many cans as a canner can if a canner can can cans, I thought a thought I thought."
+},
+"L47_N22800": {
+"pole": "positive",
+"fire": [
+"We computed the sum for n = 1, 2, 3 and 4 by hand, getting 1, 3, 6 and 10. Rather than continuing case by case, let us find a general formula valid for every n.",
+"You can buy each issue separately for six dollars, or, instead of paying one at a time, take out a subscription and get access to the entire archive.",
+"He had apologised for the lateness, then for the lie, then for the broken vase. What she wanted was not another apology but a change in his whole character.",
+"Until now we have been patching each bug as it was reported. It is time to stop fixing them one by one and redesign the entire module.",
+"Doctors had treated the rash, the fatigue and the joint pain as separate complaints. Finally a specialist decided to look at the patient as a whole."
+],
+"near": [
+"The general manager said that overall sales were satisfactory, and that the entire staff would receive a modest bonus before the holidays.",
+"For n = 1 the sum is 1. For n = 2 the sum is 3. For n = 3 the sum is 6. For n = 4 the sum is 10.",
+"She apologised for being late, for forgetting the cake and for spilling wine on the carpet, and he forgave each offence in turn.",
+"The monthly subscription costs nine dollars and can be cancelled at any time by writing to the customer service address on the website.",
+"The quadratic formula gives the roots of any second-degree polynomial in terms of its coefficients and the square root of the discriminant."
+],
+"far": [
+"The otter dived beneath the jetty and surfaced with a crab, which it cracked on its chest with a flat stone.",
+"Purple velvet curtains hung across the proscenium, and a smell of greasepaint and gaslight drifted down into the stalls.",
+"ssh -i ~/.ssh/id_ed25519 -L 8080:localhost:80 deploy@10.0.0.12 'sudo systemctl restart nginx && tail -f /var/log/nginx/error.log' # forward port eight thousand and restart",
+"Turn left at the war memorial, pass the petrol station, and you will see the blue gate just before the bridge.",
+"The volcano erupted in 1783, and the sulphurous haze that followed spread over Europe and spoiled the harvest for two summers."
+],
+"max": "So far we have worked out the value separately for n = 1, n = 2, n = 3 and n = 4, one at a time. Instead of going on case by case, let us now derive a single general formula that covers all of them at once, for the entire family."
+},
+"L9_N6153": {
+"pole": "positive",
+"fire": [
+"Two events A and B are independent if P(A ∩ B) = P(A)P(B); equivalently, P(A|B) = P(A). Otherwise the events are dependent.",
+"By Bayes' theorem, P(A|B) = P(B|A)P(A)/P(B), so the conditional probability of disease given a positive test depends on the base rate.",
+"If the cards are drawn without replacement the events are dependent, and the multiplication rule gives P(A and B) = P(A) × P(B|A).",
+"Mutually exclusive events with positive probability cannot be independent, since P(A|B) = 0 while P(A) > 0. The addition rule gives P(A ∪ B) = P(A) + P(B).",
+"Using the law of total probability, P(B) = P(B|A)P(A) + P(B|A^c)P(A^c). The events are conditionally independent given C when P(A|B,C) = P(A|C)."
+],
+"near": [
+"Let Ω be the sample space, the set of all possible outcomes ω of the experiment. Each sample point ω ∈ Ω is assigned a probability.",
+"When two coins are tossed there are four equally likely outcomes: HH, HT, TH and TT. The sample space therefore contains four sample points.",
+"The country became independent in 1962 after a long campaign, although it remained dependent on its former ruler for trade and defence.",
+"The independent variable is plotted on the horizontal axis and the dependent variable on the vertical axis, with the units given in brackets.",
+"Children are financially dependent on their parents until they finish school, and tax law allows a deduction for each dependent in the household."
+],
+"far": [
+"The gardener pruned the espaliered pears in February, tying in the new shoots with raffia along the warm south wall.",
+"Her second novel, set in a Trieste boarding house, was shortlisted for the prize and translated into eleven languages within a year.",
+"The sherpas fixed ropes on the icefall before sunrise, when the seracs were still frozen hard and least likely to topple.",
+"Scrub the mussels, pull away the beards and discard any that stay open when you tap them against the sink.",
+"The tanker ran aground on the shoal at low water and was refloated two days later with the help of four tugs."
+],
+"max": "Events A and B are independent if and only if P(A|B) = P(A); if P(A|B) ≠ P(A) the events are dependent, and Bayes' rule and the multiplication rule give P(A|B) = P(B|A)P(A)/P(B)."
+},
+"L59_N11485": {
+"pole": "positive",
+"fire": [
+"The Secretary shall keep the minutes of all meetings and shall perform such other duties as may be assigned to him by the Board of Directors.",
+"Meetings of the Committee shall be held at the principal office of the Corporation or at such other place as the Chairman may from time to time determine.",
+"The Treasurer shall have custody of the funds of the Association and shall deposit them in such banks or depositories as the Board may designate.",
+"The Commissioner shall prescribe such rules and regulations as may be necessary to carry out the purposes of this Act, and shall appoint such officers as he deems fit.",
+"Notice shall be sent to the address stated above, or to such other address as either party may specify in writing, or at such time as the parties agree."
+],
+"near": [
+"The secretary keeps the minutes, answers the telephone and orders the stationery, and on Fridays she helps the accounts department with the invoices.",
+"The tenant shall pay rent of nine hundred pounds on the first day of each month by bank transfer to the landlord's account.",
+"The board meets on the third Tuesday of every month at the town hall, and members of the public are welcome to attend.",
+"The defendant was convicted of fraud and sentenced to four years in prison, and the judge ordered that the stolen money be repaid.",
+"Vegetables such as carrots, parsnips and beetroot store well through the winter in boxes of damp sand kept in a cool shed."
+],
+"far": [
+"Saturn's moon Enceladus vents plumes of water ice from fractures near its south pole, feeding the diffuse outer ring of the planet.",
+"Lol did you see the ending last night?? I literally screamed when the dog came back, my neighbours must think I'm crazy.",
+"Cast the fly upstream of the rise, mend the line once, and let it drift over the trout without any drag.",
+"plt.scatter(df['x'], df['y'], c=df['label'], cmap='viridis', s=12, alpha=0.6)\nplt.xlabel('component 1')\nplt.ylabel('component 2')\nplt.colorbar()\nplt.tight_layout()\nplt.show()  # draw the clusters",
+"The trumpet solo opens on a blue third, climbs through two choruses and resolves over the bridge with a quote from a lullaby."
+],
+"max": "The President shall preside at all meetings, shall have such powers and shall perform such other duties as may be prescribed by the Board, and meetings shall be held at the principal office or at such other place or places and at such times as the Board may determine."
+},
+"L34_N21393": {
+"pole": "positive",
+"fire": [
+"The ligand 4,4'-methylenebis(2,6-di-tert-butylphenol) was treated with bis(triphenylphosphine)palladium(II) dichloride in THF, and the resulting bis(phosphine) complex was recrystallised from toluene.",
+"Synthesis of bis(2-ethylhexyl) phthalate and bis(trimethylsilyl)amide derivatives: 1,2-bis(diphenylphosphino)ethane (0.50 mmol) was added dropwise to a stirred solution of the metal bis(acetylacetonate).",
+"Convert 22 to binary by repeatedly dividing by 2: the remainders give 10110 in binary. Doubling a binary number shifts every bit left, so twice 10110 is 101100.",
+"Catalyst: bis(cyclopentadienyl)zirconium dichloride; cocatalyst: bis(imino)pyridine iron complex; linker: 1,4-bis(bromomethyl)benzene, 98%. Yield of the bis(amide) was 73% after chromatography.",
+"Polyurethane films were cast from methylene bis(phenyl isocyanate) and bis(2-hydroxyethyl) terephthalate, with bis(tributyltin) oxide as catalyst at 0.1 wt%."
+],
+"near": [
+"A graph is tripartite if its vertices can be split into three independent sets, with every edge joining vertices in different sets.",
+"The compound tris(triphenylphosphine)rhodium chloride, often called Wilkinson's catalyst, catalyses the hydrogenation of terminal alkenes at room temperature and pressure.",
+"The museum hosts a biennial of contemporary sculpture, and the next biennial opens in May with works from artists in forty countries.",
+"The county is fully bilingual, so road signs appear in both languages and bilingual teachers are hired for each primary school.",
+"Two friends walked to the shop and bought a pair of gloves each, then shared a couple of sandwiches on the bench outside."
+],
+"far": [
+"The fog lifted off the moor at dawn, and a shepherd whistled for his dog while the kettle began to sing inside the stone hut.",
+"She kneaded the dough until it was silky, covered it with a damp cloth, and left it near the warm stove to rise.",
+"The jury returned after lunch, and the defendant gripped the rail as the foreman unfolded a small piece of paper.",
+"Our landlord still has not fixed the leaking roof, and the bedroom ceiling now has a brown stain the size of a dinner plate.",
+"Hounds bayed across the valley, the old fiddler stamped his heel, and everyone in the barn joined the chorus."
+],
+"max": "The complex bis[bis(trimethylsilyl)amido]tin(II) was prepared from lithium bis(trimethylsilyl)amide and SnCl2; reaction with 1,2-bis(diphenylphosphino)ethane gave the bis(phosphine) adduct, while 2,6-bis(imino)pyridine gave the bis(chelate)."
+},
+"L14_N7761": {
+"pole": "positive",
+"fire": [
+"But, you may say, surely a man has a right to spend his own money as he pleases. I answer that no one has a right to ruin his children.",
+"It will be objected that this argument proves too much, since by the same reasoning we should have to abolish every tax. The objection, however, rests on a confusion.",
+"Now, I know what you're thinking: \"Isn't this just another diet book?\" Fair question. Let me show you why it isn't.",
+"Pero, dirá usted, ¿cómo puede un hombre pobre cambiar la suerte de su país? Le respondo que la historia está llena de hombres pobres que lo hicieron.",
+"Mais, me direz-vous, si tout est déterminé, à quoi bon délibérer ? On répondra que la délibération elle-même fait partie des causes."
+],
+"near": [
+"Senator Hale objected last Tuesday that the bill would cost too much, and the committee voted to delay it until the spring session.",
+"I believe that thrift is the foundation of a stable household, and in this chapter I shall set out my reasons for holding that view.",
+"You may park in the rear lot after six o'clock, and you may bring one guest to the reception without prior notice.",
+"The critics said the novel was too long when it appeared in 1921, and several reviewers complained about the ending.",
+"My opponent replied that he had never seen the letter, and the moderator then moved the debate on to transport policy."
+],
+"far": [
+"Preheat the oven to 190 C, grease a 20 cm tin, and fold the beaten egg whites through the chocolate in three additions.",
+"import numpy as np\n\ndef rotate(m, k):\n    return np.roll(m, k, axis=0)\n\nprint(rotate(np.eye(4), 2))\n# prints the matrix rotated by two rows",
+"The glacier retreated forty metres during the summer, leaving a band of grey gravel and a shallow turquoise lake below the moraine.",
+"Final score: Rovers 3, United 1. Scorers: Adeyemi (12, 44), Lind (71); Park (88). Attendance: 18,204.",
+"The bronze buckle measures 48 mm by 31 mm, with a worn green patina and traces of gilding near the hinge."
+],
+"max": "\"But,\" you will say, \"you have proved nothing; you merely assert it.\" And perhaps you will object that I have no right to speak at all. But, dear reader, you may say, what of the poor? To this I reply as follows."
+},
+"L56_N23633": {
+"pole": "positive",
+"fire": [
+"Classify the process as endothermic or exothermic, then classify the process as a physical change or a chemical change: ice melting in a glass of water.",
+"| Event | Type of process |\n|---|---|\n| DNA to mRNA | transcription |\n| mRNA to protein | translation |\n| Liquid to gas | vaporization |\n| Solid to gas | sublimation |",
+"Identify the stage of mitosis shown in each image. Cell A: chromosomes aligned at the equator - metaphase. Cell B: chromatids pulled apart - anaphase. Cell C: nuclear envelopes reforming - telophase.",
+"Match each change with its mode: gas expands at constant temperature = isothermal; gas expands with no heat exchange = adiabatic; gas heated at fixed volume = isochoric.",
+"This transformation is classified as oxidation, the second step is classified as reduction, and the final step is known as hydrolysis."
+],
+"near": [
+"Classify each animal by its group: frog, amphibian; trout, fish; sparrow, bird; gecko, reptile; otter, mammal. Write the group in the box provided.",
+"Ecological interactions: clownfish and anemone - mutualism; barnacle and whale - commensalism; tick and deer - parasitism; lion and zebra - predation.",
+"Classify each number as rational or irrational: 0.75, the square root of 2, pi, minus 4, and one third. Explain your answer.",
+"The table lists each player by position: Osei, goalkeeper; Marin, defender; Bauer, midfielder; Cruz, striker. Substitutes are shown below.",
+"Melting happens when ice warms above zero degrees, and water then boils at one hundred degrees under normal pressure at sea level."
+],
+"far": [
+"She had not been back to the house since her mother sold it, and the gate creaked exactly the way she remembered.",
+"The prime minister flew to Lisbon on Thursday for talks on fishing quotas, accompanied by two junior ministers and a small press party.",
+"Dear Mr Lowry, thank you for your letter of the 4th. We regret that the blue curtains are no longer in stock.",
+"He played the last chorus on a muted trumpet, eyes shut, while rain drummed on the club's tin roof.",
+"Blessed are the merciful, for they shall obtain mercy; blessed are the pure in heart, for they shall see God."
+],
+"max": "For each of the following, classify the process as condensation, evaporation, sublimation, deposition, melting or freezing.\n1. Dew forms on grass | Process: condensation\n2. Dry ice vanishes | Process: sublimation\n3. Frost forms | Process: deposition\n4. Classify the process as"
+},
+"L38_N15589": {
+"pole": "positive",
+"fire": [
+"The dictator was overthrown by the very army he had built to protect himself, shot by his own bodyguards in the palace courtyard.",
+"In judo you throw a larger attacker by using his own weight and momentum against him; the harder he charges, the harder he falls.",
+"Frankenstein is destroyed in the end by his own creation, hunted across the ice by the very creature he brought to life.",
+"The engineer was hoist by his own petard when the bomb he designed for the enemy went off in his own hands.",
+"After years of loyal service the star turned on the very studio that made her, and the mogul was ruined by his own protégée."
+],
+"near": [
+"The general was killed by an enemy sniper during the siege, and his troops carried his body back across the river at night.",
+"The charity was saved by its own volunteers, who raised enough money in a month to keep the shelter open through the winter.",
+"She bakes her own bread, grows her own vegetables, and makes her own soap in a shed at the end of the garden.",
+"A gang from across town robbed the bakery on Friday, taking cash from the till and smashing the front window as they left.",
+"The very first edition of the atlas was printed in Antwerp, and only a very small number of copies survive today."
+],
+"far": [
+"Photosynthesis converts carbon dioxide and water to glucose and oxygen, with chlorophyll absorbing mainly red and blue light.",
+"Take the A46 north for twelve miles, turn left at the garden centre, and the campsite is signposted on the right.",
+"The sonata opens in D minor with a slow introduction, and the second subject appears in the relative major after forty bars.",
+"Let V be a finite-dimensional vector space over R. Then every linearly independent set in V extends to a basis.",
+"Cumulus clouds built over the hills through the afternoon, with light winds and temperatures near twenty degrees."
+],
+"max": "In a bitter irony, the tyrant was murdered by his own son with the very dagger he had given him; betrayed by his own men, undone by his own scheme, he died at the hands of the very monster he had created."
+},
+"L7_N17195": {
+"pole": "positive",
+"fire": [
+"The Second Triumvirate of Octavian, Antony and Lepidus was formed in 43 BC, and the triumvirs divided the Roman provinces among themselves.",
+"Marcus Aemilius Lepidus, the weakest triumvir, was stripped of his legions in Sicily by Octavian and lived out his days as pontifex maximus.",
+"Historians call the pact of Caesar, Pompey and Crassus the First Triumvirate, though it was never a legal triumvirate like that of 43 BC.",
+"As triumvir, Antony took the East; as triumvir, Lepidus was left with Africa; the triumviral proscriptions killed Cicero.",
+"The revolt of Lepidus in 78 BC was crushed by Catulus, and this elder Lepidus fled to Sardinia, where he died; his son became a triumvir."
+],
+"near": [
+"Julius Caesar crossed the Rubicon in January of 49 BC with a single legion, and Pompey withdrew from Rome to Brundisium.",
+"The emperor Hadrian built a wall across northern Britain and spent much of his reign touring the provinces of the empire.",
+"The company was run by three directors who shared power uneasily until the youngest bought out the other two.",
+"Brihaspati, guru of the gods, and Shukra, guru of the asuras, are identified with the planets Jupiter and Venus.",
+"The Senate voted Augustus new honours, and the consuls for the year took office with sacrifices on the Capitol."
+],
+"far": [
+"The drummer counted in and the band launched into a fast blues, with the bass player grinning at somebody in the front row.",
+"Refactor the login form so that validation errors render inline, and add a unit test for the empty password case.",
+"Squeeze the lemon over the grilled fish, scatter with parsley, and serve with boiled new potatoes and a green salad.",
+"Her knee surgery went well, and the physiotherapist says she should be able to jog again by the start of summer.",
+"The quarterly report shows rising sales of heat pumps and a small decline in gas boiler installations."
+],
+"max": "The Triumvirate of Lepidus, Antony and Octavian: Lepidus became triumvir in 43 BC, the triumvirs renewed the triumvirate at Tarentum, and Octavian expelled Lepidus from the Triumvirate in 36 BC, ending the career of the triumvir Lepidus."
+},
+"L51_N9673": {
+"pole": "positive",
+"fire": [
+"\"When the soldiers came, [we] hid in the cellar,\" she recalled. \"[They] searched the house, but [they] never looked under the stairs, and [he] told us later that [it] was luck.\"",
+"The witness said: \"After the meeting [he] asked me to destroy the file. I refused, and [he] said that [she] would do it instead.\"",
+"**Short answer:** yes, **you** can do it. If **you** skip the first step, **it** will still work, but **I** would not recommend it, because **they** may reject the form.",
+"\"[I]t was clear that [he] had no intention of paying,\" the judge wrote, adding that \"[she] was entitled to rely on what [he] had told her.\"",
+"HITS OF THE SIXTIES: (I Can't Get No) Satisfaction; (You're the) Devil in Disguise; (They Long to Be) Close to You; (It's) Not Unusual."
+],
+"near": [
+"When the soldiers came we hid in the cellar, and they searched the house but never looked under the stairs, she recalled.",
+"The museum opened in 1931 and has three floors of galleries, a small library and a garden with views over the harbour.",
+"Name: Alice Moreno\nRole: Analyst\nOffice: Leeds\n---\nName: Pavel Dusek\nRole: Driver\nOffice: Brno\n---",
+"He asked me to destroy the file after the meeting, but I refused, so he said that someone else would do it.",
+"The results were positive, and you can do it yourself if you follow each of the steps in the order given here."
+],
+"far": [
+"Waves rolled in long and grey under the pier while gulls wheeled and cried above the fish market at closing time.",
+"Butter, sugar, flour, eggs, vanilla, salt: cream the first two together until pale and fluffy before adding anything else.",
+"The oak had stood on the green for four centuries before lightning split its trunk during a summer storm.",
+"Granite is an intrusive igneous rock composed mostly of quartz, alkali feldspar and plagioclase with minor mica.",
+"The striker curled a free kick over the wall and into the top corner with two minutes of extra time remaining."
+],
+"max": "\"[He] told me that [they] were coming,\" she said. \"[I] asked whether [she] knew, and [he] said [it] did not matter. When [they] arrived, [he] was gone, and [we] never saw [him] again; [it] was over.\""
+},
+"L58_N24649": {
+"pole": "positive",
+"fire": [
+"The service was wonderful, so we paid the bill and left a generous tip for our waiter before heading out into the rain.",
+"Dinner came to $48.00. If Maria leaves a 25% tip for her server, how much does she pay in total?",
+"The bartender remembered our names all night, so my husband left her a twenty-dollar tip on the counter.",
+"El camarero fue tan amable que, después de pagar la cuenta, le dejamos una buena propina sobre la mesa.",
+"The cab driver carried both suitcases up the stairs, and I thanked him and handed him a ten-dollar tip."
+],
+"near": [
+"A bookie at the racecourse gave him a hot tip on the third race, and he lost forty pounds on the horse by teatime.",
+"The waiter brought us menus and a jug of water, and then he explained that the soup of the day was leek and potato.",
+"Here is a useful tip for gardeners: water your tomatoes early in the morning so the leaves dry before the sun is strong.",
+"The police acted on an anonymous tip and found the stolen paintings in a warehouse on the edge of the city.",
+"She left a generous donation to the animal shelter in her will, along with her house and a small collection of clocks."
+],
+"far": [
+"Neutron stars form when the core of a massive star collapses, packing more than a solar mass into a sphere twenty kilometres wide.",
+"The treaty of 1648 ended thirty years of war and recognised the independence of the Dutch Republic from Spain.",
+"void swap(int *a, int *b) {\n    int t = *a;\n    *a = *b;\n    *b = t;\n}\n// swaps the two integers in place",
+"The otter slipped off the bank, vanished beneath the brown water, and surfaced with an eel writhing in its jaws.",
+"Every bounded sequence of real numbers has a convergent subsequence, a result usually credited to Bolzano and Weierstrass."
+],
+"max": "Our waitress was so attentive and kind that when the restaurant bill came we left her a generous 25% tip, and my dad left another $20 tip on the table for the server."
+},
+"L56_N12242": {
+"pole": "positive",
+"fire": [
+"Using DNA from museum specimens, scientists might be able to bring back the woolly mammoth, and some hope to bring back the passenger pigeon or the thylacine.",
+"Humans have driven many animals to extinction, including the dodo, the great auk, the Steller's sea cow and the passenger pigeon.",
+"De-extinction company Colossal says it will resurrect the Tasmanian tiger within a decade, after first reviving the dodo.",
+"Hunters wiped out the great auk by 1844, and sailors exterminated the dodo less than a century after landing on Mauritius.",
+"Should we clone extinct species? Supporters of de-extinction want to see the woolly mammoth roam Siberia again and flocks of the passenger pigeon return."
+],
+"near": [
+"After the lawsuit, the company might be able to bring back the original logo, and some customers hope to bring back the old recipe too.",
+"Fossils of Australopithecus afarensis, about 3.2 million years old, and of the early whale Ambulocetus show key transitional anatomy.",
+"Conservationists are working to protect the giant panda, the snow leopard and the black rhino from poaching and habitat loss.",
+"The zoo has brought its penguins back indoors for the winter, and visitors can now watch them through a glass wall.",
+"Hunters in the county must hold a licence to shoot deer, and the season runs from the first of November to the end of January."
+],
+"far": [
+"The central bank held interest rates at four percent, citing sticky inflation in services and a cooling labour market.",
+"Plug the HDMI cable into the port marked ARC, then open the sound menu and choose external speakers.",
+"She sang the aria in a borrowed gown, and the applause went on so long that the conductor put down his baton.",
+"Solve for x: 3x + 7 = 22. Subtract 7 from both sides, then divide by 3 to get x = 5.",
+"The bride's uncle gave a rambling speech about fishing, and somebody at the back began to clap too early."
+],
+"max": "In the age of de-extinction, geneticists hope to bring back the woolly mammoth, to resurrect the thylacine, to revive the dodo, and to clone the passenger pigeon, undoing the harm done when humans wiped out the great auk and the moa."
+},
+"L26_N8815": {
+"pole": "positive",
+"fire": [
+"If you travel back in time and kill your own grandfather before your father is born, you erase yourself and could never have gone back to kill him.",
+"The time traveler stepped out in Dallas, 1963, determined to stop the assassination and change the past, but the timeline kept repairing itself.",
+"\"You cannot alter the timeline,\" the Doctor warned. \"If you save her, you rewrite history, and everything that follows will be undone.\"",
+"She built the machine for one reason: to go back to that night, prevent the accident, and undo what had happened to her brother.",
+"Marty realises he has altered the past by interfering with his parents' first meeting, and he must fix history before he is erased from the photograph."
+],
+"near": [
+"The historian spent years in the archive studying the past, and her book describes the assassination using letters found in a Vienna attic.",
+"A rational agent must choose the action with the highest expected utility, and the estimator necessarily converges as the sample grows.",
+"They changed the meeting from Tuesday to Thursday, and the assistant altered the calendar and sent new invitations to everybody.",
+"My grandfather was killed in the war in 1944, and my grandmother never talked about the past with any of her children.",
+"The train was early for once, so we had time to change our clothes and stop for coffee before travelling back to the hotel."
+],
+"far": [
+"Simmer the lentils with bay leaf, cumin and a pinch of salt until soft, then stir in spinach and lemon juice.",
+"The reef shelters parrotfish, groupers and several kinds of shrimp, all feeding among the branching corals at night.",
+"Invoice 2217: forty boxes of A4 paper, twelve toner cartridges, delivery included. Payment due within thirty days.",
+"The carpet is hand-knotted wool with a madder-red field, and the fringe at one end has been rewoven.",
+"Enzyme activity rose with temperature up to 37 degrees and then fell sharply as the protein denatured."
+],
+"max": "The time traveler went back to 1889 to kill Hitler as a baby and change the past, but by altering history he created a paradox: preventing the war erased the timeline in which he had traveled back to change it."
+},
+"L48_N20304": {
+"pole": "positive",
+"fire": [
+"A monk asked Zhaozhou, \"What is the meaning of Bodhidharma's coming from the West?\" Zhaozhou said, \"The cypress tree in the courtyard.\"",
+"A monk asked Dongshan, \"What is Buddha?\" Dongshan replied, \"Three pounds of flax.\" The monk bowed and withdrew.",
+"Someone asked Master Yunmen, \"What is Buddha?\" The Master said, \"A dried shit-stick.\" At this the monk had a great awakening.",
+"僧問：「如何是佛？」師云：「麻三斤。」僧問趙州：「狗子還有佛性也無？」州云：「無。」",
+"Linji ascended the hall. A monk asked, \"What is the great meaning of the Buddha-dharma?\" The master gave a shout, and the monk bowed. \"This one can hold his own in debate,\" the Master said."
+],
+"near": [
+"The Buddha taught the Four Noble Truths at Sarnath, and the monks who heard him became the first members of the sangha.",
+"The spa has a zen garden with raked gravel, bamboo fountains and a quiet lounge where guests can sip green tea.",
+"A student asked the professor, \"What is inflation?\" The professor replied, \"A general rise in the level of prices over time.\"",
+"Theravada monks in Thailand follow 227 rules of conduct and go out each morning to receive alms from lay supporters.",
+"I felt totally zen after the yoga class, so I turned off my phone and spent the afternoon reading on the balcony."
+],
+"far": [
+"The turbocharger boosts intake pressure to 1.4 bar, raising peak torque to 340 Nm between 1,800 and 4,500 rpm.",
+"SELECT name, SUM(total) FROM orders WHERE year = 2021 GROUP BY name ORDER BY SUM(total) DESC LIMIT 10;",
+"The goalkeeper signed a four-year contract worth nine million euros and will wear the number thirteen shirt.",
+"Whisk the eggs with the cream, pour over the bacon, and bake until the quiche is set and golden on top.",
+"Tickets for the ferry cost twelve pounds for adults, and dogs travel free on the open deck in summer."
+],
+"max": "A monk asked Zhaozhou, \"What is Buddha?\" The Master said, \"Wash your bowl.\" The monk asked, \"What is the meaning of the Patriarch's coming from the West?\" Zhaozhou said, \"The cypress tree in the courtyard.\" Yunmen commented, \"Guan!\""
+},
+"L55_N25011": {
+"pole": "positive",
+"fire": [
+"The psychic closed her eyes, took my hand, and told me that in a past life I had been a healer in ancient Egypt.",
+"The Buddha then explained that in a former life, he himself had been that elephant king, and Devadatta in a previous life had been the hunter.",
+"I swear my accountant was a drill sergeant in a past life, because nobody else could make a receipt feel like a court martial.",
+"Under hypnosis she began to describe her past life as a servant in Georgian London, down to the name of the street.",
+"Before he became a pastry chef he was, in a previous life, a corporate lawyer with a corner office and an ulcer."
+],
+"near": [
+"Hindus believe that the soul is reborn many times, and that karma shapes the conditions into which each new being arrives.",
+"In a past issue of this magazine we reviewed three tents, and readers wrote in to suggest others worth testing.",
+"The psychic told me that I would meet a tall stranger next year and that money would come to me from overseas.",
+"He lived a quiet life in the village, walked his dog each morning, and died at home at the age of ninety-one.",
+"The Buddha taught the monks to watch the breath and to see that all conditioned things are impermanent and unsatisfactory."
+],
+"far": [
+"The pump delivers 60 litres per minute at 3 bar, and the seals should be replaced after two thousand hours of use.",
+"npm install --save-dev eslint prettier\nnpx eslint --init\nThen add a lint script to package.json and run it in CI.",
+"Copper futures slipped two percent on Monday as stockpiles rose and Chinese factory orders came in weak.",
+"Fold the corner to the centre line, crease it sharply, and turn the paper over before making the second fold.",
+"The delegation inspected the bridge, noted corrosion on four bearings, and recommended a weight limit of eighteen tonnes."
+],
+"max": "During the past-life regression the psychic said, \"In a past life you were a priestess, and in a previous life before that you were a soldier; I can see that in another past life we knew each other.\""
+},
+"L28_N1380": {
+"pole": "negative",
+"fire": [
+"Is Twitter down? Thousands of users reported that the site was down this morning, with Downdetector showing a spike in outages around 9 a.m.",
+"The website crashed within minutes of tickets going on sale, and the app was still down two hours later. It is now back online.",
+"Update: WhatsApp and Instagram are back up after a global outage. All services have been restored and the apps are working normally again.",
+"Our status page shows that the API is operational, the dashboard is online, and login servers are up and running after maintenance.",
+"Reddit is down for many users right now; if the site isn't loading for you, you're not alone. We'll update when the servers are back online."
+],
+"near": [
+"The old bridge collapsed on Sunday after weeks of heavy rain, and engineers say its failure was caused by scour around the piers.",
+"Facebook admitted that the personal data of 87 million users had been harvested without consent, prompting a security inquiry.",
+"Her new website has a lovely layout with big photographs, a short biography, and a page for ordering prints.",
+"The company's plan failed in the first year, and the founders sold what was left of the business to a competitor.",
+"He sat down by the fire, put his feet up on the stool, and opened the newspaper to the crossword page."
+],
+"far": [
+"The abbess ordered a new psalter for the choir in 1382, and the illuminator was paid in wheat and candle wax.",
+"Badgers dig extensive setts in sandy soil, lining the chambers with dry grass and bracken gathered at night.",
+"Boil the quinces whole until soft, rub the pulp through a sieve, and cook it slowly with an equal weight of sugar.",
+"The viola enters alone with a falling figure, answered four bars later by the second violin in canon.",
+"The river meanders across a wide floodplain, leaving oxbow lakes and terraces of coarse gravel along its margin."
+],
+"max": "Is the website down right now? Twitter is down, Facebook is down, and the app keeps crashing; Downdetector shows a major outage. Update: the site is back up, the servers are back online, and all services are working again."
+},
+"L2_N21338": {
+"pole": "positive",
+"fire": [
+"Assemble the frame first, then assemble the drawers; any unassembled parts should be kept in the bag until the cabinet is fully assembled.",
+"La asamblea nacional se reunió el martes, y la asamblea de vecinos aprobó el presupuesto por amplia mayoría.",
+"The crew assembled the telescope in orbit, and assembling the mirror took longer than assembling the rest of it.",
+"A large crowd had assembled in the square, and the assembled guests rose when the mayor began to reassemble his notes.",
+"The genome was assembled with a de Bruijn graph assembler, and unassembled reads were reassembled in a second pass."
+],
+"near": [
+"The crowd gathered in the square at noon, and people continued to collect around the fountain until the mayor came out.",
+"The general assembly met on Friday, and the school assembly was moved to the hall because of rain.",
+"Put the frame together first, then build the drawers; keep loose parts in the bag until the cabinet is complete.",
+"The string ensemble performed two quartets, and the whole ensemble joined the soloist for the final piece.",
+"The police met to convene a panel, and members congregated in the lobby before the hearing started at ten."
+],
+"far": [
+"The moon was low and orange over the estuary, and curlews called from somewhere out on the dark mud.",
+"Her fever broke on the third night, and by morning she was asking for toast and honey.",
+"Sulphur dioxide levels fell by a third after the smelter closed, and lichens have begun to return to the hillside.",
+"He lost his passport in Naples, spent two days at the consulate, and missed his sister's wedding.",
+"The triangle has sides 5, 12 and 13, so it is right-angled and its area is thirty square units."
+],
+"max": "Question: How do I assemble an unassembled bookcase if the pre-assembled parts must be disassembled and then reassembled before assembling the shelves?"
+},
+"L56_N16113": {
+"pole": "positive",
+"fire": [
+"The moth-eye surface consists of tapered nanopillars with a height of 200 nm and a spacing of 250 nm, which suppress reflection across the visible range.",
+"Shark-skin riblets on the film were spaced 100 micrometres apart with a rib height of 50 micrometres, reducing drag by eight percent.",
+"Each gecko toe carries setae about 5 µm in diameter that split into spatulae roughly 200 nm wide.",
+"The anodised alumina membrane has hexagonally ordered pores with a diameter of 80 nm, an interpore distance of 105 nm and a depth of 2 µm.",
+"The lotus leaf is covered with papillae about 10 µm in diameter, each coated with wax tubules approximately 100 nm across."
+],
+"near": [
+"Grind the dried leaves and pass the powder through a 60 mesh sieve; particles retained on the sieve are returned to the mill.",
+"The sand was graded with a No. 200 sieve, and activated carbon of 80-100 mesh was packed into the column.",
+"The warehouse is 60 metres long and 25 metres wide, with a ceiling height of 9 metres and four loading bays.",
+"The surface of the table was smooth and polished, with a dark stain and a thin coat of beeswax on top.",
+"Gecko lizards are found in warm climates and are active at night, hunting moths and other insects around lights."
+],
+"far": [
+"The archbishop refused to crown the usurper, and by Easter the barons had taken up arms in the northern counties.",
+"My sister texted to say the party was cancelled, so we ordered a pizza and watched an old western.",
+"Verb endings in the imperfect are regular, and students should learn the three exceptions before the test.",
+"The plaintiff seeks damages for breach of contract, interest, and costs, and demands trial by jury.",
+"Bidding for the estate closed at noon, and the winning family plans to turn the stables into a tearoom."
+],
+"max": "The textured film mimics moth-eye structures: conical pillars etched into the surface with a base diameter of 150 nm, a height of 300 nm and a pitch of 200 nm, between pores with a diameter of 50 nm."
+},
+"L15_N4975": {
+"pole": "positive",
+"fire": [
+"Don't put off your taxes until the last minute; people who wait until the last moment to file make more mistakes and pay more.",
+"Students who leave their homework until the last minute often stay up all night and turn in work they are not proud of.",
+"Ha sempre rimandato tutto all'ultimo momento, e anche questa volta ha studiato per l'esame all'ultimo minuto.",
+"Não deixe a declaração do imposto de renda para a última hora: quem espera até o último momento corre o risco de pagar multa.",
+"他总是把作业拖到最后一刻才做，报税也要等到最后一分钟，结果常常出错，还要熬夜补救。"
+],
+"near": [
+"The shop stays open until nine o'clock on Fridays, and the car park closes at half past ten.",
+"The final chapter of the book deals with the treaty, and the last page has a map of the new borders.",
+"He arrived late to the meeting because of traffic, apologised to everyone, and took a seat at the back.",
+"She waited until her brother came home from school, and then they walked the dog down to the canal.",
+"Complete your tax return early in the year, keep copies of every receipt, and check the totals with a calculator."
+],
+"far": [
+"The kingfisher is a compact bird with a dagger bill, bright blue back and orange breast, found along slow rivers.",
+"Titanium dioxide crystallises as rutile, anatase or brookite, and the anatase form is the most active photocatalyst.",
+"The chapel's east window shows Saint Cuthbert with an otter at his feet and a ruined tower behind.",
+"public class Node { int value; Node next; Node(int v) { value = v; } }\n// singly linked list node with a constructor",
+"Olive groves cover the southern slopes, and the village is known for its ceramics and goat cheese."
+],
+"max": "If you procrastinate and keep putting off your tax return until the last minute, waiting until the very last moment to start, you will rush; don't leave homework or taxes to the last possible moment."
+},
+"L55_N16641": {
+"pole": "positive",
+"fire": [
+"Losing that job felt like a disaster, but it turned out to be a blessing in disguise, because the setback was really an opportunity in disguise.",
+"Read the label: that \"granola bar\" is nothing but a candy bar in disguise, with more sugar than a doughnut.",
+"At first x^4 - 5x^2 + 4 = 0 looks frightening, but it is really a quadratic equation in disguise: substitute u = x^2.",
+"The so-called consultation fee is just a tax in disguise, and the \"voluntary\" programme is really a mandate in disguise.",
+"Most problems are opportunities in disguise, and this puzzle about handshakes is actually a graph theory question in disguise."
+],
+"near": [
+"A whale is a mammal, not a fish, and it belongs to the order Cetacea along with dolphins and porpoises.",
+"The spy wore a false beard and a postman's uniform as a disguise, and nobody at the embassy recognised him.",
+"The granola bar contains oats, honey, almonds and dried cranberries, and each bar weighs forty grams.",
+"The quadratic equation x^2 - 5x + 6 = 0 has two real roots, and they are found by factoring the left side.",
+"She lost her job in the spring, found another one in the autumn, and moved closer to her parents at Christmas."
+],
+"far": [
+"The tide tables for Whitby give high water at 04:12 and 16:38, with a range of just over four metres.",
+"Peel and grate the carrots, toss with cumin seeds and orange juice, and chill for an hour before serving.",
+"The regiment marched north through the pass at night, leaving its wagons and two field guns behind.",
+"Basalt columns form when thick lava cools slowly and contracts, cracking along polygonal joints that run down from the surface.",
+"Passengers should have their boarding passes ready; gate 14 will close twenty minutes before departure."
+],
+"max": "That setback was really an opportunity in disguise, just as this so-called \"health bar\" is really a candy bar in disguise and this scary-looking equation is actually a quadratic in disguise."
+},
+"L59_N18234": {
+"pole": "positive",
+"fire": [
+"The golden poison dart frog, Phyllobates terribilis, is a tiny, toxic, brightly colored frog from the rainforests of Colombia whose skin holds enough batrachotoxin to kill ten people.",
+"Deep in the Amazon we spotted a small, toxic, brightly colored frog on a leaf: a strawberry poison dart frog, Oophaga pumilio.",
+"Keeping Dendrobates tinctorius: these dart frogs need a humid tropical terrarium with bromeliads, and a group of Ranitomeya thumbnail frogs can share it.",
+"The red-eyed tree frog of Costa Rica sleeps under leaves by day, while the blue poison dart frog hunts ants on the forest floor.",
+"Indigenous hunters rub their blowgun darts on the back of a brightly colored poison frog, the most toxic vertebrate on Earth."
+],
+"near": [
+"The grizzly bear is a large brown mammal of North America that feeds on salmon, berries and roots before its winter sleep.",
+"Knit the first row in green yarn, change to the red yarn, and finish with a small felt button on the hat.",
+"The rainforest of Colombia receives more than five metres of rain a year, and its soils are thin and poor in nutrients.",
+"The inland taipan is a highly venomous snake from the deserts of Australia, and its bite is rarely fatal with antivenom.",
+"Her brightly colored scarf was made of silk, and she wore it to the market with a small straw hat."
+],
+"far": [
+"The court of appeal held that the clause was void for uncertainty and remitted the matter to the trial judge.",
+"Compound interest is calculated on the principal plus accumulated interest, so the balance grows exponentially over time.",
+"The violinist tuned her instrument, nodded to the pianist, and began the slow movement of the Brahms sonata.",
+"Steel prices fell in March after several mills in Ohio restarted furnaces that had been idle since the strike.",
+"The satellite entered a polar orbit at 705 kilometres and began sending radiometer data the following week."
+],
+"max": "Poison dart frogs such as the golden poison frog (Phyllobates terribilis), the strawberry poison dart frog (Oophaga pumilio) and the blue poison dart frog (Dendrobates tinctorius azureus) are small, toxic, brightly colored frogs of tropical rainforests."
+},
+"L28_N16278": {
+"pole": "positive",
+"fire": [
+"They rented the office on the third floor, and by Monday the new office had desks, a printer and a small kitchen.",
+"Ich sitze heute im Büro, aber mein Kollege arbeitet von zu Hause; unser Büro liegt direkt am Bahnhof.",
+"L'ufficio si trova al secondo piano, e dall'ufficio del direttore si vede tutta la piazza.",
+"La oficina está cerrada hoy, así que nos reuniremos en otra oficina, al otro lado de la calle.",
+"She walked into his office, closed the door, and left the envelope on the desk before going back to her own office."
+],
+"near": [
+"He held office for eight years, and when he left office in 1953 his party had lost both houses of Congress.",
+"Er bekleidete das Amt des Bürgermeisters zwölf Jahre lang, bevor er sein Amt an seine Nachfolgerin abgab.",
+"She ran for public office twice and was sworn into office on a cold January morning by the chief justice.",
+"Il ricoprì la carica di ministro per tre anni e lasciò la carica dopo lo scandalo delle banche.",
+"They rented the apartment on the third floor, and by Monday the kitchen had shelves, a stove and a small table."
+],
+"far": [
+"Wolves returned to the valley in 1995, and the willows along the river have grown taller since the elk moved on.",
+"The moons of Jupiter include Io, whose volcanoes are driven by tidal heating from the giant planet.",
+"Stir the risotto gently, adding the stock one ladle at a time until the rice is creamy but still firm.",
+"Let f be continuous on [a, b]; then f attains its maximum and minimum at points of the interval.",
+"The minstrel sang of a drowned city, and the king wept into his beard by the dying fire."
+],
+"max": "Our office is on the ground floor of an office building; the new office in Berlin is a small Büro near the station, and the Milan office is an ufficio above a bank. She rented the office yesterday."
+},
+"L58_N13860": {
+"pole": "positive",
+"fire": [
+"Klimatet påverkar hela samhället, och det nya förslaget förändrar hur det svenska näringslivet utvecklar sitt arbete.",
+"Barnet bor i ett stort rött hus vid vattnet, och på taket sitter ett litet djur som betraktar det öppna fönstret.",
+"Regeringen beslutade att förbättra det gamla systemet, eftersom det påverkade många människor och försvårade samarbetet mellan kommunerna.",
+"Det lilla landet har ett vackert språk, ett kallt klimat och ett välfungerande rättssystem som skyddar varje enskilt barn.",
+"Ett okänt flurbel ligger på bordet; flurblet är grönt, och det nya flurblet innehåller ett litet hemligt meddelande."
+],
+"near": [
+"Das Kind wohnt in einem großen roten Haus am Wasser, und auf dem Dach sitzt ein kleines Tier vor dem offenen Fenster.",
+"Sweden has a parliament of 349 members, and the Swedish language distinguishes between common and neuter gender in its nouns.",
+"Het kind woont in een groot rood huis aan het water, en op het dak zit een klein dier bij het raam.",
+"En stor bil, en gammal man och en svart katt; en röd stol, en liten flicka, en lång väg och en kall vinter.",
+"Lapsi asuu suuressa punaisessa talossa veden äärellä, ja katolla istuu pieni eläin avoimen ikkunan vieressä koko kesän ja syksyn ajan joka vuosi."
+],
+"far": [
+"Evaluate the integral of x^2 from 0 to 3: the antiderivative is x^3/3, so the value is 27/3 - 0 = 9.",
+"Cut the tomatoes in half, sprinkle with salt, and roast slowly until they collapse and the edges turn dark.",
+"for i in range(10):\n    if i % 2 == 0:\n        total += i\nprint('sum of evens:', total)",
+"The pitcher threw eight scoreless innings before the closer gave up a home run in the bottom of the ninth.",
+"黄河发源于青藏高原，流经九个省区，最后注入渤海，是中国第二长的河流。"
+],
+"max": "Det nya klimatavtalet påverkar det svenska samhället: det förändrar näringslivet, påverkar språket, försvårar arbetet och förbättrar välståndet, och ett litet barn i ett stort hus upplever det förändrade landskapet."
+},
+"L16_N10735": {
+"pole": "positive",
+"fire": [
+"Among the variants of Cinderella are Perrault's Donkeyskin, the Grimms' Aschenputtel, and the Chinese tale of Yeh-Shen.",
+"The story of Ye Xian, recorded by Duan Chengshi in the ninth century, is often called the oldest Cinderella story.",
+"In Aschenputtel, the Grimms' darker version, the stepsisters cut off their toes and heel to fit the golden slipper.",
+"Perrault's Donkeyskin tells of a princess who flees her father in an ass's hide; like Cinderella, she is known by a token that fits only her.",
+"My class compared Yeh-Shen: A Cinderella Story from China with Aschenputtel and with Disney's Cinderella."
+],
+"near": [
+"In this regional tale a kitchen girl called Little Ash-Cap is helped by a speckled cow and dances with a lord at the fair.",
+"The girl lost her shoe on the stairs at midnight, and the young man searched the whole town for its owner.",
+"Folklorists sort tales by type number, and the index lists hundreds of plots about persecuted heroines and magical helpers.",
+"The carpenter's daughter married a wealthy duke, and the village talked about the wedding for years afterwards.",
+"The museum displays a pair of glass shoes made in Venice, along with gowns and fans from the royal court."
+],
+"far": [
+"The reactor was shut down for refuelling, and inspectors checked the welds on the primary coolant loop with ultrasound.",
+"Inflation expectations fell in June, while wage growth slowed and the yield curve stayed inverted.",
+"Apply two coats of primer to bare metal, sanding lightly between coats, and leave overnight before painting.",
+"The midfielder tore a ligament in training and will miss the rest of the season, the club confirmed.",
+"To reset the router, hold the small button for ten seconds until the green light starts to blink."
+],
+"max": "Cinderella variants: Donkeyskin (Perrault), Aschenputtel (Grimm), Yeh-Shen and Ye Xian (China), Cendrillon, Cenerentola. Students read Yeh-Shen, then Aschenputtel, then Donkeyskin, and compare each with Cinderella."
+}
+}

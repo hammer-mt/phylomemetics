@@ -52,3 +52,16 @@ name-detector units (24 of 33 by the paper's own count) still look like names wh
 ## Compute (not yet approved)
 
 Two short sessions on one rented GPU: about 1 hour to collect top passages and activations, then the agents write, then about 1 hour to score.
+
+## Changes before measurement
+
+- **40 neurons, not 60.** One of the three writers (20 neurons, assigned at random) was stopped partway by a safety classifier and
+  saved nothing. Its explanations are ordinary, the cause is unknown, and it was not retried. The 39 of the other 40 that the writers
+  judged positive-side are scored.
+- **Reference maximum.** The highest gate-open response over our sample (about 5 million tokens, position 0 and attention-sink
+  tokens left out: residual norm above 10 times the passage median). "Strong" is 30% of it. Also reported against the highest
+  positive value in the gallery's own cue list (`published_peak`).
+- **Random directions.** Unit Gaussian vectors over a layer's MLP activations, each channel first divided by its RMS on the sample, so that
+  a few loud channels do not decide. No gate rule applies to them.
+- **Part 2 units.** Top families of `discover.py`'s rule on gate-open 32B activations, strongest first, up to 32 families (fewer if
+  fewer exist). They are not filtered for names. Passages for explanations come from the same pool for every group.
